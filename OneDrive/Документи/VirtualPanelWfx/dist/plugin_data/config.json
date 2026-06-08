@@ -1,0 +1,15 @@
+{
+  "categories": [
+    "Favorites",
+    "Documents",
+    "Projects",
+    "Tools",
+    "Temporary"
+  ],
+  "copyDirectoriesRecursive": false,
+  "enableLogging": true,
+  "missingPrefix": "[missing]",
+  "safeDeleteOnly": true,
+  "showMissingPrefix": true,
+  "version": 1
+}

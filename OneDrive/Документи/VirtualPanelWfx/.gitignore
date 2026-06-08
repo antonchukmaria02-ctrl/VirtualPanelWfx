@@ -1,0 +1,11 @@
+build/
+*.obj
+*.pdb
+*.ilk
+*.exp
+*.lib
+plugin_data/logs/*.log
+plugin_data/*.backup.json
+plugin_data/*.broken
+plugin_data/*.tmp
+

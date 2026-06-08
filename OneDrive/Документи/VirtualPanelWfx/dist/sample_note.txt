@@ -1,0 +1,6 @@
+VirtualPanel WFX test file.
+
+This plain text file is included to make opening tests visible in Notepad.
+It is referenced from links.json as a portable target path.
+
+You can add this same real file to other virtual categories with F5.

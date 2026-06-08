@@ -1,0 +1,698 @@
+﻿
+2026-05-19T18:35:19 [INFO] VirtualPanel WFX started
+2026-05-19T18:35:19 [INFO] Loaded links.json
+2026-05-19T18:35:19 [INFO] Status op=1 state=0 dir=\
+2026-05-19T18:35:19 [INFO] Status op=1 state=1 dir=\
+2026-05-19T18:37:59 [INFO] Status op=1 state=0 dir=\_Tags
+2026-05-19T18:37:59 [INFO] Status op=1 state=1 dir=\_Tags
+2026-05-19T18:38:01 [INFO] Status op=1 state=0 dir=\
+2026-05-19T18:38:01 [INFO] Status op=1 state=1 dir=\
+2026-05-19T19:14:35 [INFO] Status op=1 state=0 dir=\_Recent
+2026-05-19T19:14:35 [INFO] Status op=1 state=1 dir=\_Recent
+2026-05-19T19:14:37 [INFO] Status op=1 state=0 dir=\
+2026-05-19T19:14:37 [INFO] Status op=1 state=1 dir=\
+2026-05-19T19:14:38 [INFO] Status op=1 state=0 dir=\_Tags
+2026-05-19T19:14:38 [INFO] Status op=1 state=1 dir=\_Tags
+2026-05-19T19:14:39 [INFO] Status op=1 state=0 dir=\
+2026-05-19T19:14:39 [INFO] Status op=1 state=1 dir=\
+2026-05-19T19:14:40 [INFO] Status op=1 state=0 dir=\Documents
+2026-05-19T19:14:40 [INFO] Status op=1 state=1 dir=\Documents
+2026-05-19T19:14:48 [INFO] Status op=1 state=0 dir=\
+2026-05-19T19:14:48 [INFO] Status op=1 state=1 dir=\
+2026-05-19T19:14:49 [INFO] Status op=1 state=0 dir=\Projects
+2026-05-19T19:14:49 [INFO] Status op=1 state=1 dir=\Projects
+2026-05-19T19:14:51 [INFO] Status op=1 state=0 dir=\
+2026-05-19T19:14:51 [INFO] Status op=1 state=1 dir=\
+2026-05-19T19:14:52 [INFO] Status op=1 state=0 dir=\Favorites
+2026-05-19T19:14:52 [INFO] Status op=1 state=1 dir=\Favorites
+2026-05-19T19:14:55 [INFO] Status op=1 state=0 dir=\
+2026-05-19T19:14:55 [INFO] Status op=1 state=1 dir=\
+2026-05-19T19:14:56 [INFO] Status op=1 state=0 dir=\Temporary
+2026-05-19T19:14:56 [INFO] Status op=1 state=1 dir=\Temporary
+2026-05-19T19:14:59 [INFO] Status op=1 state=0 dir=\
+2026-05-19T19:14:59 [INFO] Status op=1 state=1 dir=\
+2026-05-19T19:15:00 [INFO] Status op=1 state=0 dir=\Tools
+2026-05-19T19:15:00 [INFO] Status op=1 state=1 dir=\Tools
+2026-05-19T19:15:01 [INFO] Status op=1 state=0 dir=\
+2026-05-19T19:15:01 [INFO] Status op=1 state=1 dir=\
+2026-05-19T19:15:03 [INFO] Status op=11 state=0 dir=
+2026-05-19T19:15:07 [INFO] Status op=11 state=1 dir=
+2026-05-19T20:55:05 [INFO] VirtualPanel WFX started
+2026-05-19T20:55:05 [INFO] Loaded links.json
+2026-05-19T20:55:05 [INFO] Status op=1 state=0 dir=\
+2026-05-19T20:55:05 [INFO] Status op=1 state=1 dir=\
+2026-05-19T20:58:36 [INFO] Status op=1 state=0 dir=\Documents
+2026-05-19T20:58:36 [INFO] Status op=1 state=1 dir=\Documents
+2026-05-19T20:58:49 [INFO] Status op=5 state=0 dir=\Documents\
+2026-05-19T20:58:49 [INFO] FsPutFile local=c:\WPI_Log.txt remote=\Documents\WPI_Log.txt
+2026-05-19T20:58:49 [INFO] Added link: Documents\WPI_Log.txt
+2026-05-19T20:58:49 [INFO] Status op=5 state=1 dir=\Documents\
+2026-05-19T20:58:49 [INFO] Status op=1 state=0 dir=\Documents
+2026-05-19T20:58:49 [INFO] Status op=1 state=1 dir=\Documents
+2026-05-19T21:01:29 [INFO] Status op=11 state=0 dir=\Documents
+2026-05-19T21:01:30 [INFO] Opened target: D:\SPZ_TP_3KYRS\Markhyvka\maryxsww\VirtualPanelWfx\dist\.\demo_files\notes.txt
+2026-05-19T21:01:30 [INFO] Status op=11 state=1 dir=\Documents
+2026-05-19T21:02:37 [INFO] Status op=3 state=0 dir=\Documents\
+2026-05-19T21:02:37 [INFO] FsGetFile remote=\Documents\[missing] missing_manual.pdf local=c:\[missing] missing_manual.pdf
+2026-05-19T21:02:37 [ERROR] Copy failed, missing target: D:\SPZ_TP_3KYRS\Markhyvka\maryxsww\VirtualPanelWfx\dist\.\demo_files\missing_manual.pdf
+2026-05-19T21:02:38 [INFO] Status op=3 state=1 dir=\Documents\
+2026-05-19T21:02:50 [INFO] Status op=3 state=0 dir=\Documents\
+2026-05-19T21:02:50 [INFO] FsGetFile remote=\Documents\notes.txt local=c:\notes.txt
+2026-05-19T21:02:50 [ERROR] File copy failed: Cannot copy the real target file.
+2026-05-19T21:02:52 [INFO] Status op=3 state=1 dir=\Documents\
+2026-05-19T21:03:23 [INFO] Status op=3 state=0 dir=\Documents\
+2026-05-19T21:03:23 [INFO] FsGetFile remote=\Documents\report.rtf local=c:\Temp\report.rtf
+2026-05-19T21:03:23 [INFO] Copied real file target: D:\SPZ_TP_3KYRS\Markhyvka\maryxsww\VirtualPanelWfx\dist\.\demo_files\report.rtf
+2026-05-19T21:03:23 [INFO] Status op=3 state=1 dir=\Documents\
+2026-05-19T21:04:27 [INFO] Status op=6 state=0 dir=\Documents
+2026-05-19T21:04:27 [INFO] FsRenMovFile old=\Documents\report.rtf new=\Documents\report111.rtf
+2026-05-19T21:04:27 [INFO] Renamed virtual link: \Documents\report.rtf -> \Documents\report111.rtf
+2026-05-19T21:04:27 [INFO] Status op=6 state=1 dir=\Documents
+2026-05-19T21:04:40 [INFO] Status op=6 state=0 dir=\Documents
+2026-05-19T21:04:40 [INFO] FsRenMovFile old=\Documents\report.rtf new=\Documents\report111.rtf
+2026-05-19T21:04:40 [ERROR] Entry rename failed: entry not found
+2026-05-19T21:04:40 [INFO] Status op=6 state=1 dir=\Documents
+2026-05-19T21:04:40 [INFO] Status op=1 state=0 dir=\Documents
+2026-05-19T21:04:40 [INFO] Status op=1 state=1 dir=\Documents
+2026-05-19T21:05:33 [INFO] Status op=8 state=0 dir=\Documents\
+2026-05-19T21:05:33 [INFO] FsDeleteFileW remoteName=\Documents\WPI_Log.txt
+2026-05-19T21:05:33 [INFO] Deleted virtual link: WPI_Log.txt
+2026-05-19T21:05:33 [INFO] Status op=8 state=1 dir=\Documents\
+2026-05-19T21:05:33 [INFO] Status op=1 state=0 dir=\Documents
+2026-05-19T21:05:33 [INFO] Status op=1 state=1 dir=\Documents
+2026-05-19T21:06:20 [INFO] Status op=1 state=0 dir=\
+2026-05-19T21:06:20 [INFO] Status op=1 state=1 dir=\
+2026-05-19T21:06:22 [INFO] Status op=1 state=0 dir=\_All
+2026-05-19T21:06:22 [INFO] Status op=1 state=1 dir=\_All
+2026-05-19T21:06:43 [INFO] Status op=1 state=0 dir=\
+2026-05-19T21:06:43 [INFO] Status op=1 state=1 dir=\
+2026-05-19T21:06:44 [INFO] Status op=1 state=0 dir=\_Missing
+2026-05-19T21:06:44 [INFO] Status op=1 state=1 dir=\_Missing
+2026-05-19T21:07:01 [INFO] Status op=1 state=0 dir=\
+2026-05-19T21:07:01 [INFO] Status op=1 state=1 dir=\
+2026-05-19T21:07:04 [INFO] Status op=1 state=0 dir=\_Recent
+2026-05-19T21:07:04 [INFO] Status op=1 state=1 dir=\_Recent
+2026-05-19T21:07:22 [INFO] Status op=1 state=0 dir=\
+2026-05-19T21:07:22 [INFO] Status op=1 state=1 dir=\
+2026-05-19T21:07:23 [INFO] Status op=1 state=0 dir=\_Tags
+2026-05-19T21:07:23 [INFO] Status op=1 state=1 dir=\_Tags
+2026-05-19T21:08:21 [INFO] Status op=1 state=0 dir=\
+2026-05-19T21:08:21 [INFO] Status op=1 state=1 dir=\
+2026-05-19T21:08:22 [INFO] Status op=1 state=0 dir=\_Missing
+2026-05-19T21:08:22 [INFO] Status op=1 state=1 dir=\_Missing
+2026-05-19T21:08:23 [INFO] Status op=11 state=0 dir=\_Missing
+2026-05-19T21:08:23 [ERROR] Open failed: D:\SPZ_TP_3KYRS\Markhyvka\maryxsww\VirtualPanelWfx\dist\.\demo_files\missing_manual.pdf - Target file or folder was not found.
+2026-05-19T21:09:14 [INFO] Status op=11 state=1 dir=\_Missing
+2026-05-19T21:09:15 [INFO] Status op=1 state=0 dir=\
+2026-05-19T21:09:15 [INFO] Status op=1 state=1 dir=\
+2026-05-19T21:09:18 [INFO] Status op=1 state=0 dir=\_Tags
+2026-05-19T21:09:18 [INFO] Status op=1 state=1 dir=\_Tags
+2026-05-19T21:09:24 [INFO] Status op=1 state=0 dir=\_Tags\readonly
+2026-05-19T21:09:24 [INFO] Status op=1 state=1 dir=\_Tags\readonly
+2026-05-19T21:09:30 [INFO] Status op=8 state=0 dir=\_Tags\readonly\
+2026-05-19T21:09:30 [INFO] FsDeleteFileW remoteName=\_Tags\readonly\protected_note.txt
+2026-05-19T21:09:52 [INFO] RemoveDir ignored non-category: \_Tags\readonly\protected_note.txt
+2026-05-19T21:09:58 [INFO] Status op=8 state=1 dir=\_Tags\readonly\
+2026-05-19T21:09:58 [INFO] Status op=1 state=0 dir=\_Tags\readonly
+2026-05-19T21:09:58 [INFO] Status op=1 state=1 dir=\_Tags\readonly
+2026-05-19T21:10:00 [INFO] Status op=1 state=0 dir=\_Tags\readonly
+2026-05-19T21:10:00 [INFO] Status op=1 state=1 dir=\_Tags\readonly
+2026-06-05T16:20:25 [INFO] VirtualPanel WFX started
+2026-06-05T16:20:25 [INFO] Loaded links.json
+2026-06-05T16:22:27 [INFO] VirtualPanel WFX started
+2026-06-05T16:22:27 [INFO] Loaded links.json
+2026-06-05T16:22:29 [INFO] Status op=1 state=0 dir=\
+2026-06-05T16:22:29 [INFO] Status op=1 state=1 dir=\
+2026-06-05T16:28:47 [INFO] Status op=1 state=0 dir=\Favorites
+2026-06-05T16:28:47 [INFO] Status op=1 state=1 dir=\Favorites
+2026-06-05T17:09:30 [INFO] Status op=5 state=0 dir=\Favorites\
+2026-06-05T17:09:30 [INFO] FsPutFile local=c:\Program Files\Google\Chrome\Application\chrome.exe remote=\Favorites\Chrome\Application\chrome.exe
+2026-06-05T17:09:30 [INFO] Added link: Favorites\chrome.exe
+2026-06-05T17:09:30 [INFO] FsPutFile local=c:\Program Files\Google\Chrome\Application\chrome.VisualElementsManifest.xml remote=\Favorites\Chrome\Application\chrome.VisualElementsManifest.xml
+2026-06-05T17:09:30 [INFO] Added link: Favorites\chrome.VisualElementsManifest.xml
+2026-06-05T17:09:30 [INFO] FsPutFile local=c:\Program Files\Google\Chrome\Application\chrome_proxy.exe remote=\Favorites\Chrome\Application\chrome_proxy.exe
+2026-06-05T17:09:30 [INFO] Added link: Favorites\chrome_proxy.exe
+2026-06-05T17:09:30 [INFO] FsPutFile local=c:\Program Files\Google\Chrome\Application\initial_preferences remote=\Favorites\Chrome\Application\initial_preferences
+2026-06-05T17:09:30 [INFO] Added link: Favorites\initial_preferences
+2026-06-05T17:09:30 [INFO] FsPutFile local=c:\Program Files\Google\Chrome\Application\148.0.7778.217\148.0.7778.217.manifest remote=\Favorites\Chrome\Application\148.0.7778.217\148.0.7778.217.manifest
+2026-06-05T17:09:30 [INFO] Added link: Favorites\148.0.7778.217.manifest
+2026-06-05T17:09:30 [INFO] FsPutFile local=c:\Program Files\Google\Chrome\Application\148.0.7778.217\chrome.dll remote=\Favorites\Chrome\Application\148.0.7778.217\chrome.dll
+2026-06-05T17:09:30 [INFO] Added link: Favorites\chrome.dll
+2026-06-05T17:09:30 [INFO] FsPutFile local=c:\Program Files\Google\Chrome\Application\148.0.7778.217\chrome.dll.sig remote=\Favorites\Chrome\Application\148.0.7778.217\chrome.dll.sig
+2026-06-05T17:09:30 [INFO] Added link: Favorites\chrome.dll.sig
+2026-06-05T17:09:30 [INFO] FsPutFile local=c:\Program Files\Google\Chrome\Application\148.0.7778.217\chrome.exe.sig remote=\Favorites\Chrome\Application\148.0.7778.217\chrome.exe.sig
+2026-06-05T17:09:30 [INFO] Added link: Favorites\chrome.exe.sig
+2026-06-05T17:09:30 [INFO] FsPutFile local=c:\Program Files\Google\Chrome\Application\148.0.7778.217\chrome_100_percent.pak remote=\Favorites\Chrome\Application\148.0.7778.217\chrome_100_percent.pak
+2026-06-05T17:09:30 [INFO] Added link: Favorites\chrome_100_percent.pak
+2026-06-05T17:09:30 [INFO] FsPutFile local=c:\Program Files\Google\Chrome\Application\148.0.7778.217\chrome_200_percent.pak remote=\Favorites\Chrome\Application\148.0.7778.217\chrome_200_percent.pak
+2026-06-05T17:09:30 [INFO] Added link: Favorites\chrome_200_percent.pak
+2026-06-05T17:09:30 [INFO] FsPutFile local=c:\Program Files\Google\Chrome\Application\148.0.7778.217\chrome_elf.dll remote=\Favorites\Chrome\Application\148.0.7778.217\chrome_elf.dll
+2026-06-05T17:09:30 [INFO] Added link: Favorites\chrome_elf.dll
+2026-06-05T17:09:30 [INFO] FsPutFile local=c:\Program Files\Google\Chrome\Application\148.0.7778.217\chrome_pwa_launcher.exe remote=\Favorites\Chrome\Application\148.0.7778.217\chrome_pwa_launcher.exe
+2026-06-05T17:09:30 [INFO] Added link: Favorites\chrome_pwa_launcher.exe
+2026-06-05T17:09:30 [INFO] FsPutFile local=c:\Program Files\Google\Chrome\Application\148.0.7778.217\chrome_wer.dll remote=\Favorites\Chrome\Application\148.0.7778.217\chrome_wer.dll
+2026-06-05T17:09:30 [INFO] Added link: Favorites\chrome_wer.dll
+2026-06-05T17:09:30 [INFO] FsPutFile local=c:\Program Files\Google\Chrome\Application\148.0.7778.217\d3dcompiler_47.dll remote=\Favorites\Chrome\Application\148.0.7778.217\d3dcompiler_47.dll
+2026-06-05T17:09:31 [INFO] Added link: Favorites\d3dcompiler_47.dll
+2026-06-05T17:09:31 [INFO] FsPutFile local=c:\Program Files\Google\Chrome\Application\148.0.7778.217\dxcompiler.dll remote=\Favorites\Chrome\Application\148.0.7778.217\dxcompiler.dll
+2026-06-05T17:09:31 [INFO] Added link: Favorites\dxcompiler.dll
+2026-06-05T17:09:31 [INFO] FsPutFile local=c:\Program Files\Google\Chrome\Application\148.0.7778.217\dxil.dll remote=\Favorites\Chrome\Application\148.0.7778.217\dxil.dll
+2026-06-05T17:09:31 [INFO] Added link: Favorites\dxil.dll
+2026-06-05T17:09:31 [INFO] FsPutFile local=c:\Program Files\Google\Chrome\Application\148.0.7778.217\elevated_tracing_service.exe remote=\Favorites\Chrome\Application\148.0.7778.217\elevated_tracing_service.exe
+2026-06-05T17:09:31 [INFO] Added link: Favorites\elevated_tracing_service.exe
+2026-06-05T17:09:31 [INFO] FsPutFile local=c:\Program Files\Google\Chrome\Application\148.0.7778.217\elevation_service.exe remote=\Favorites\Chrome\Application\148.0.7778.217\elevation_service.exe
+2026-06-05T17:09:31 [INFO] Added link: Favorites\elevation_service.exe
+2026-06-05T17:09:31 [INFO] FsPutFile local=c:\Program Files\Google\Chrome\Application\148.0.7778.217\eventlog_provider.dll remote=\Favorites\Chrome\Application\148.0.7778.217\eventlog_provider.dll
+2026-06-05T17:09:31 [INFO] Added link: Favorites\eventlog_provider.dll
+2026-06-05T17:09:31 [INFO] FsPutFile local=c:\Program Files\Google\Chrome\Application\148.0.7778.217\icudtl.dat remote=\Favorites\Chrome\Application\148.0.7778.217\icudtl.dat
+2026-06-05T17:09:31 [INFO] Added link: Favorites\icudtl.dat
+2026-06-05T17:09:31 [INFO] FsPutFile local=c:\Program Files\Google\Chrome\Application\148.0.7778.217\libEGL.dll remote=\Favorites\Chrome\Application\148.0.7778.217\libEGL.dll
+2026-06-05T17:09:31 [INFO] Added link: Favorites\libEGL.dll
+2026-06-05T17:09:31 [INFO] FsPutFile local=c:\Program Files\Google\Chrome\Application\148.0.7778.217\libGLESv2.dll remote=\Favorites\Chrome\Application\148.0.7778.217\libGLESv2.dll
+2026-06-05T17:09:31 [INFO] Added link: Favorites\libGLESv2.dll
+2026-06-05T17:09:31 [INFO] FsPutFile local=c:\Program Files\Google\Chrome\Application\148.0.7778.217\notification_helper.exe remote=\Favorites\Chrome\Application\148.0.7778.217\notification_helper.exe
+2026-06-05T17:09:31 [INFO] Added link: Favorites\notification_helper.exe
+2026-06-05T17:09:31 [INFO] FsPutFile local=c:\Program Files\Google\Chrome\Application\148.0.7778.217\optimization_guide_internal.dll remote=\Favorites\Chrome\Application\148.0.7778.217\optimization_guide_internal.dll
+2026-06-05T17:09:31 [INFO] Added link: Favorites\optimization_guide_internal.dll
+2026-06-05T17:09:31 [INFO] FsPutFile local=c:\Program Files\Google\Chrome\Application\148.0.7778.217\os_update_handler.exe remote=\Favorites\Chrome\Application\148.0.7778.217\os_update_handler.exe
+2026-06-05T17:09:31 [INFO] Added link: Favorites\os_update_handler.exe
+2026-06-05T17:09:31 [INFO] FsPutFile local=c:\Program Files\Google\Chrome\Application\148.0.7778.217\resources.pak remote=\Favorites\Chrome\Application\148.0.7778.217\resources.pak
+2026-06-05T17:09:31 [INFO] Added link: Favorites\resources.pak
+2026-06-05T17:09:31 [INFO] FsPutFile local=c:\Program Files\Google\Chrome\Application\148.0.7778.217\v8_context_snapshot.bin remote=\Favorites\Chrome\Application\148.0.7778.217\v8_context_snapshot.bin
+2026-06-05T17:09:32 [INFO] Added link: Favorites\v8_context_snapshot.bin
+2026-06-05T17:09:32 [INFO] FsPutFile local=c:\Program Files\Google\Chrome\Application\148.0.7778.217\vk_swiftshader.dll remote=\Favorites\Chrome\Application\148.0.7778.217\vk_swiftshader.dll
+2026-06-05T17:09:32 [INFO] Added link: Favorites\vk_swiftshader.dll
+2026-06-05T17:09:32 [INFO] FsPutFile local=c:\Program Files\Google\Chrome\Application\148.0.7778.217\vk_swiftshader_icd.json remote=\Favorites\Chrome\Application\148.0.7778.217\vk_swiftshader_icd.json
+2026-06-05T17:09:32 [INFO] Added link: Favorites\vk_swiftshader_icd.json
+2026-06-05T17:09:32 [INFO] FsPutFile local=c:\Program Files\Google\Chrome\Application\148.0.7778.217\vulkan-1.dll remote=\Favorites\Chrome\Application\148.0.7778.217\vulkan-1.dll
+2026-06-05T17:09:32 [INFO] Added link: Favorites\vulkan-1.dll
+2026-06-05T17:09:32 [INFO] FsPutFile local=c:\Program Files\Google\Chrome\Application\148.0.7778.217\default_apps\external_extensions.json remote=\Favorites\Chrome\Application\148.0.7778.217\default_apps\external_extensions.json
+2026-06-05T17:09:32 [INFO] Added link: Favorites\external_extensions.json
+2026-06-05T17:09:32 [INFO] FsPutFile local=c:\Program Files\Google\Chrome\Application\148.0.7778.217\Extensions\external_extensions.json remote=\Favorites\Chrome\Application\148.0.7778.217\Extensions\external_extensions.json
+2026-06-05T17:09:32 [INFO] Added link: Favorites\external_extensions.json (2)
+2026-06-05T17:09:32 [INFO] FsPutFile local=c:\Program Files\Google\Chrome\Application\148.0.7778.217\Installer\chrmstp.exe remote=\Favorites\Chrome\Application\148.0.7778.217\Installer\chrmstp.exe
+2026-06-05T17:09:32 [INFO] Added link: Favorites\chrmstp.exe
+2026-06-05T17:09:32 [INFO] FsPutFile local=c:\Program Files\Google\Chrome\Application\148.0.7778.217\Installer\setup.exe remote=\Favorites\Chrome\Application\148.0.7778.217\Installer\setup.exe
+2026-06-05T17:09:32 [INFO] Added link: Favorites\setup.exe
+2026-06-05T17:09:32 [INFO] FsPutFile local=c:\Program Files\Google\Chrome\Application\148.0.7778.217\IwaKeyDistribution\iwa-key-distribution.pb remote=\Favorites\Chrome\Application\148.0.7778.217\IwaKeyDistribution\iwa-key-distribution.pb
+2026-06-05T17:09:32 [INFO] Added link: Favorites\iwa-key-distribution.pb
+2026-06-05T17:09:32 [INFO] FsPutFile local=c:\Program Files\Google\Chrome\Application\148.0.7778.217\IwaKeyDistribution\manifest.json remote=\Favorites\Chrome\Application\148.0.7778.217\IwaKeyDistribution\manifest.json
+2026-06-05T17:09:32 [INFO] Added link: Favorites\manifest.json
+2026-06-05T17:09:32 [INFO] FsPutFile local=c:\Program Files\Google\Chrome\Application\148.0.7778.217\Locales\af.pak remote=\Favorites\Chrome\Application\148.0.7778.217\Locales\af.pak
+2026-06-05T17:09:32 [INFO] Added link: Favorites\af.pak
+2026-06-05T17:09:32 [INFO] FsPutFile local=c:\Program Files\Google\Chrome\Application\148.0.7778.217\Locales\af_FEMININE.pak remote=\Favorites\Chrome\Application\148.0.7778.217\Locales\af_FEMININE.pak
+2026-06-05T17:09:33 [INFO] Added link: Favorites\af_FEMININE.pak
+2026-06-05T17:09:33 [INFO] FsPutFile local=c:\Program Files\Google\Chrome\Application\148.0.7778.217\Locales\af_MASCULINE.pak remote=\Favorites\Chrome\Application\148.0.7778.217\Locales\af_MASCULINE.pak
+2026-06-05T17:09:33 [INFO] Added link: Favorites\af_MASCULINE.pak
+2026-06-05T17:09:33 [INFO] FsPutFile local=c:\Program Files\Google\Chrome\Application\148.0.7778.217\Locales\af_NEUTER.pak remote=\Favorites\Chrome\Application\148.0.7778.217\Locales\af_NEUTER.pak
+2026-06-05T17:09:33 [INFO] Added link: Favorites\af_NEUTER.pak
+2026-06-05T17:09:33 [INFO] FsPutFile local=c:\Program Files\Google\Chrome\Application\148.0.7778.217\Locales\am.pak remote=\Favorites\Chrome\Application\148.0.7778.217\Locales\am.pak
+2026-06-05T17:09:33 [INFO] Added link: Favorites\am.pak
+2026-06-05T17:09:33 [INFO] FsPutFile local=c:\Program Files\Google\Chrome\Application\148.0.7778.217\Locales\am_FEMININE.pak remote=\Favorites\Chrome\Application\148.0.7778.217\Locales\am_FEMININE.pak
+2026-06-05T17:09:33 [INFO] Added link: Favorites\am_FEMININE.pak
+2026-06-05T17:09:33 [INFO] FsPutFile local=c:\Program Files\Google\Chrome\Application\148.0.7778.217\Locales\am_MASCULINE.pak remote=\Favorites\Chrome\Application\148.0.7778.217\Locales\am_MASCULINE.pak
+2026-06-05T17:09:33 [INFO] Added link: Favorites\am_MASCULINE.pak
+2026-06-05T17:09:33 [INFO] FsPutFile local=c:\Program Files\Google\Chrome\Application\148.0.7778.217\Locales\am_NEUTER.pak remote=\Favorites\Chrome\Application\148.0.7778.217\Locales\am_NEUTER.pak
+2026-06-05T17:09:33 [INFO] Added link: Favorites\am_NEUTER.pak
+2026-06-05T17:09:33 [INFO] FsPutFile local=c:\Program Files\Google\Chrome\Application\148.0.7778.217\Locales\ar.pak remote=\Favorites\Chrome\Application\148.0.7778.217\Locales\ar.pak
+2026-06-05T17:09:33 [INFO] Added link: Favorites\ar.pak
+2026-06-05T17:09:33 [INFO] FsPutFile local=c:\Program Files\Google\Chrome\Application\148.0.7778.217\Locales\ar_FEMININE.pak remote=\Favorites\Chrome\Application\148.0.7778.217\Locales\ar_FEMININE.pak
+2026-06-05T17:09:33 [INFO] Added link: Favorites\ar_FEMININE.pak
+2026-06-05T17:09:33 [INFO] FsPutFile local=c:\Program Files\Google\Chrome\Application\148.0.7778.217\Locales\ar_MASCULINE.pak remote=\Favorites\Chrome\Application\148.0.7778.217\Locales\ar_MASCULINE.pak
+2026-06-05T17:09:33 [INFO] Added link: Favorites\ar_MASCULINE.pak
+2026-06-05T17:09:33 [INFO] FsPutFile local=c:\Program Files\Google\Chrome\Application\148.0.7778.217\Locales\ar_NEUTER.pak remote=\Favorites\Chrome\Application\148.0.7778.217\Locales\ar_NEUTER.pak
+2026-06-05T17:09:33 [INFO] Added link: Favorites\ar_NEUTER.pak
+2026-06-05T17:09:33 [INFO] FsPutFile local=c:\Program Files\Google\Chrome\Application\148.0.7778.217\Locales\bg.pak remote=\Favorites\Chrome\Application\148.0.7778.217\Locales\bg.pak
+2026-06-05T17:09:33 [INFO] Added link: Favorites\bg.pak
+2026-06-05T17:09:33 [INFO] FsPutFile local=c:\Program Files\Google\Chrome\Application\148.0.7778.217\Locales\bg_FEMININE.pak remote=\Favorites\Chrome\Application\148.0.7778.217\Locales\bg_FEMININE.pak
+2026-06-05T17:09:33 [INFO] Added link: Favorites\bg_FEMININE.pak
+2026-06-05T17:09:33 [INFO] FsPutFile local=c:\Program Files\Google\Chrome\Application\148.0.7778.217\Locales\bg_MASCULINE.pak remote=\Favorites\Chrome\Application\148.0.7778.217\Locales\bg_MASCULINE.pak
+2026-06-05T17:09:34 [INFO] Added link: Favorites\bg_MASCULINE.pak
+2026-06-05T17:09:34 [INFO] FsPutFile local=c:\Program Files\Google\Chrome\Application\148.0.7778.217\Locales\bg_NEUTER.pak remote=\Favorites\Chrome\Application\148.0.7778.217\Locales\bg_NEUTER.pak
+2026-06-05T17:09:34 [INFO] Added link: Favorites\bg_NEUTER.pak
+2026-06-05T17:09:34 [INFO] FsPutFile local=c:\Program Files\Google\Chrome\Application\148.0.7778.217\Locales\bn.pak remote=\Favorites\Chrome\Application\148.0.7778.217\Locales\bn.pak
+2026-06-05T17:09:34 [INFO] Added link: Favorites\bn.pak
+2026-06-05T17:09:34 [INFO] FsPutFile local=c:\Program Files\Google\Chrome\Application\148.0.7778.217\Locales\bn_FEMININE.pak remote=\Favorites\Chrome\Application\148.0.7778.217\Locales\bn_FEMININE.pak
+2026-06-05T17:09:34 [INFO] Added link: Favorites\bn_FEMININE.pak
+2026-06-05T17:09:34 [INFO] FsPutFile local=c:\Program Files\Google\Chrome\Application\148.0.7778.217\Locales\bn_MASCULINE.pak remote=\Favorites\Chrome\Application\148.0.7778.217\Locales\bn_MASCULINE.pak
+2026-06-05T17:09:34 [INFO] Added link: Favorites\bn_MASCULINE.pak
+2026-06-05T17:09:34 [INFO] FsPutFile local=c:\Program Files\Google\Chrome\Application\148.0.7778.217\Locales\bn_NEUTER.pak remote=\Favorites\Chrome\Application\148.0.7778.217\Locales\bn_NEUTER.pak
+2026-06-05T17:09:34 [INFO] Added link: Favorites\bn_NEUTER.pak
+2026-06-05T17:09:34 [INFO] FsPutFile local=c:\Program Files\Google\Chrome\Application\148.0.7778.217\Locales\ca.pak remote=\Favorites\Chrome\Application\148.0.7778.217\Locales\ca.pak
+2026-06-05T17:09:34 [INFO] Added link: Favorites\ca.pak
+2026-06-05T17:09:34 [INFO] FsPutFile local=c:\Program Files\Google\Chrome\Application\148.0.7778.217\Locales\ca_FEMININE.pak remote=\Favorites\Chrome\Application\148.0.7778.217\Locales\ca_FEMININE.pak
+2026-06-05T17:09:35 [INFO] Added link: Favorites\ca_FEMININE.pak
+2026-06-05T17:09:35 [INFO] FsPutFile local=c:\Program Files\Google\Chrome\Application\148.0.7778.217\Locales\ca_MASCULINE.pak remote=\Favorites\Chrome\Application\148.0.7778.217\Locales\ca_MASCULINE.pak
+2026-06-05T17:09:35 [INFO] Added link: Favorites\ca_MASCULINE.pak
+2026-06-05T17:09:35 [INFO] FsPutFile local=c:\Program Files\Google\Chrome\Application\148.0.7778.217\Locales\ca_NEUTER.pak remote=\Favorites\Chrome\Application\148.0.7778.217\Locales\ca_NEUTER.pak
+2026-06-05T17:09:36 [INFO] Added link: Favorites\ca_NEUTER.pak
+2026-06-05T17:09:36 [INFO] FsPutFile local=c:\Program Files\Google\Chrome\Application\148.0.7778.217\Locales\cs.pak remote=\Favorites\Chrome\Application\148.0.7778.217\Locales\cs.pak
+2026-06-05T17:09:36 [INFO] Added link: Favorites\cs.pak
+2026-06-05T17:09:36 [INFO] FsPutFile local=c:\Program Files\Google\Chrome\Application\148.0.7778.217\Locales\cs_FEMININE.pak remote=\Favorites\Chrome\Application\148.0.7778.217\Locales\cs_FEMININE.pak
+2026-06-05T17:09:36 [INFO] Added link: Favorites\cs_FEMININE.pak
+2026-06-05T17:09:36 [INFO] FsPutFile local=c:\Program Files\Google\Chrome\Application\148.0.7778.217\Locales\cs_MASCULINE.pak remote=\Favorites\Chrome\Application\148.0.7778.217\Locales\cs_MASCULINE.pak
+2026-06-05T17:09:36 [INFO] Added link: Favorites\cs_MASCULINE.pak
+2026-06-05T17:09:36 [INFO] FsPutFile local=c:\Program Files\Google\Chrome\Application\148.0.7778.217\Locales\cs_NEUTER.pak remote=\Favorites\Chrome\Application\148.0.7778.217\Locales\cs_NEUTER.pak
+2026-06-05T17:09:36 [INFO] Added link: Favorites\cs_NEUTER.pak
+2026-06-05T17:09:36 [INFO] FsPutFile local=c:\Program Files\Google\Chrome\Application\148.0.7778.217\Locales\da.pak remote=\Favorites\Chrome\Application\148.0.7778.217\Locales\da.pak
+2026-06-05T17:09:36 [INFO] Added link: Favorites\da.pak
+2026-06-05T17:09:36 [INFO] FsPutFile local=c:\Program Files\Google\Chrome\Application\148.0.7778.217\Locales\da_FEMININE.pak remote=\Favorites\Chrome\Application\148.0.7778.217\Locales\da_FEMININE.pak
+2026-06-05T17:09:36 [INFO] Added link: Favorites\da_FEMININE.pak
+2026-06-05T17:09:36 [INFO] FsPutFile local=c:\Program Files\Google\Chrome\Application\148.0.7778.217\Locales\da_MASCULINE.pak remote=\Favorites\Chrome\Application\148.0.7778.217\Locales\da_MASCULINE.pak
+2026-06-05T17:09:36 [INFO] Added link: Favorites\da_MASCULINE.pak
+2026-06-05T17:09:36 [INFO] FsPutFile local=c:\Program Files\Google\Chrome\Application\148.0.7778.217\Locales\da_NEUTER.pak remote=\Favorites\Chrome\Application\148.0.7778.217\Locales\da_NEUTER.pak
+2026-06-05T17:09:36 [INFO] Added link: Favorites\da_NEUTER.pak
+2026-06-05T17:09:36 [INFO] FsPutFile local=c:\Program Files\Google\Chrome\Application\148.0.7778.217\Locales\de.pak remote=\Favorites\Chrome\Application\148.0.7778.217\Locales\de.pak
+2026-06-05T17:09:36 [INFO] Added link: Favorites\de.pak
+2026-06-05T17:09:36 [INFO] FsPutFile local=c:\Program Files\Google\Chrome\Application\148.0.7778.217\Locales\de_FEMININE.pak remote=\Favorites\Chrome\Application\148.0.7778.217\Locales\de_FEMININE.pak
+2026-06-05T17:09:36 [INFO] Added link: Favorites\de_FEMININE.pak
+2026-06-05T17:09:36 [INFO] FsPutFile local=c:\Program Files\Google\Chrome\Application\148.0.7778.217\Locales\de_MASCULINE.pak remote=\Favorites\Chrome\Application\148.0.7778.217\Locales\de_MASCULINE.pak
+2026-06-05T17:09:36 [INFO] Added link: Favorites\de_MASCULINE.pak
+2026-06-05T17:09:36 [INFO] FsPutFile local=c:\Program Files\Google\Chrome\Application\148.0.7778.217\Locales\de_NEUTER.pak remote=\Favorites\Chrome\Application\148.0.7778.217\Locales\de_NEUTER.pak
+2026-06-05T17:09:37 [INFO] Added link: Favorites\de_NEUTER.pak
+2026-06-05T17:09:37 [INFO] FsPutFile local=c:\Program Files\Google\Chrome\Application\148.0.7778.217\Locales\el.pak remote=\Favorites\Chrome\Application\148.0.7778.217\Locales\el.pak
+2026-06-05T17:09:37 [INFO] Added link: Favorites\el.pak
+2026-06-05T17:09:37 [INFO] FsPutFile local=c:\Program Files\Google\Chrome\Application\148.0.7778.217\Locales\el_FEMININE.pak remote=\Favorites\Chrome\Application\148.0.7778.217\Locales\el_FEMININE.pak
+2026-06-05T17:09:37 [INFO] Added link: Favorites\el_FEMININE.pak
+2026-06-05T17:09:37 [INFO] FsPutFile local=c:\Program Files\Google\Chrome\Application\148.0.7778.217\Locales\el_MASCULINE.pak remote=\Favorites\Chrome\Application\148.0.7778.217\Locales\el_MASCULINE.pak
+2026-06-05T17:09:37 [INFO] Added link: Favorites\el_MASCULINE.pak
+2026-06-05T17:09:37 [INFO] FsPutFile local=c:\Program Files\Google\Chrome\Application\148.0.7778.217\Locales\el_NEUTER.pak remote=\Favorites\Chrome\Application\148.0.7778.217\Locales\el_NEUTER.pak
+2026-06-05T17:09:37 [INFO] Added link: Favorites\el_NEUTER.pak
+2026-06-05T17:09:37 [INFO] FsPutFile local=c:\Program Files\Google\Chrome\Application\148.0.7778.217\Locales\en-GB.pak remote=\Favorites\Chrome\Application\148.0.7778.217\Locales\en-GB.pak
+2026-06-05T17:09:37 [INFO] Added link: Favorites\en-GB.pak
+2026-06-05T17:09:37 [INFO] FsPutFile local=c:\Program Files\Google\Chrome\Application\148.0.7778.217\Locales\en-GB_FEMININE.pak remote=\Favorites\Chrome\Application\148.0.7778.217\Locales\en-GB_FEMININE.pak
+2026-06-05T17:09:37 [INFO] Added link: Favorites\en-GB_FEMININE.pak
+2026-06-05T17:09:37 [INFO] FsPutFile local=c:\Program Files\Google\Chrome\Application\148.0.7778.217\Locales\en-GB_MASCULINE.pak remote=\Favorites\Chrome\Application\148.0.7778.217\Locales\en-GB_MASCULINE.pak
+2026-06-05T17:09:37 [INFO] Added link: Favorites\en-GB_MASCULINE.pak
+2026-06-05T17:09:37 [INFO] FsPutFile local=c:\Program Files\Google\Chrome\Application\148.0.7778.217\Locales\en-GB_NEUTER.pak remote=\Favorites\Chrome\Application\148.0.7778.217\Locales\en-GB_NEUTER.pak
+2026-06-05T17:09:38 [INFO] Added link: Favorites\en-GB_NEUTER.pak
+2026-06-05T17:09:38 [INFO] FsPutFile local=c:\Program Files\Google\Chrome\Application\148.0.7778.217\Locales\en-US.pak remote=\Favorites\Chrome\Application\148.0.7778.217\Locales\en-US.pak
+2026-06-05T17:09:38 [INFO] Added link: Favorites\en-US.pak
+2026-06-05T17:09:38 [INFO] FsPutFile local=c:\Program Files\Google\Chrome\Application\148.0.7778.217\Locales\en-US_FEMININE.pak remote=\Favorites\Chrome\Application\148.0.7778.217\Locales\en-US_FEMININE.pak
+2026-06-05T17:09:38 [INFO] Added link: Favorites\en-US_FEMININE.pak
+2026-06-05T17:09:38 [INFO] FsPutFile local=c:\Program Files\Google\Chrome\Application\148.0.7778.217\Locales\en-US_MASCULINE.pak remote=\Favorites\Chrome\Application\148.0.7778.217\Locales\en-US_MASCULINE.pak
+2026-06-05T17:09:38 [INFO] Added link: Favorites\en-US_MASCULINE.pak
+2026-06-05T17:09:38 [INFO] FsPutFile local=c:\Program Files\Google\Chrome\Application\148.0.7778.217\Locales\en-US_NEUTER.pak remote=\Favorites\Chrome\Application\148.0.7778.217\Locales\en-US_NEUTER.pak
+2026-06-05T17:09:38 [INFO] Added link: Favorites\en-US_NEUTER.pak
+2026-06-05T17:09:38 [INFO] FsPutFile local=c:\Program Files\Google\Chrome\Application\148.0.7778.217\Locales\es-419.pak remote=\Favorites\Chrome\Application\148.0.7778.217\Locales\es-419.pak
+2026-06-05T17:09:38 [INFO] Added link: Favorites\es-419.pak
+2026-06-05T17:09:38 [INFO] FsPutFile local=c:\Program Files\Google\Chrome\Application\148.0.7778.217\Locales\es-419_FEMININE.pak remote=\Favorites\Chrome\Application\148.0.7778.217\Locales\es-419_FEMININE.pak
+2026-06-05T17:09:38 [INFO] Added link: Favorites\es-419_FEMININE.pak
+2026-06-05T17:09:38 [INFO] FsPutFile local=c:\Program Files\Google\Chrome\Application\148.0.7778.217\Locales\es-419_MASCULINE.pak remote=\Favorites\Chrome\Application\148.0.7778.217\Locales\es-419_MASCULINE.pak
+2026-06-05T17:09:38 [INFO] Added link: Favorites\es-419_MASCULINE.pak
+2026-06-05T17:09:38 [INFO] FsPutFile local=c:\Program Files\Google\Chrome\Application\148.0.7778.217\Locales\es-419_NEUTER.pak remote=\Favorites\Chrome\Application\148.0.7778.217\Locales\es-419_NEUTER.pak
+2026-06-05T17:09:38 [INFO] Added link: Favorites\es-419_NEUTER.pak
+2026-06-05T17:09:38 [INFO] FsPutFile local=c:\Program Files\Google\Chrome\Application\148.0.7778.217\Locales\es.pak remote=\Favorites\Chrome\Application\148.0.7778.217\Locales\es.pak
+2026-06-05T17:09:39 [INFO] Added link: Favorites\es.pak
+2026-06-05T17:09:39 [INFO] FsPutFile local=c:\Program Files\Google\Chrome\Application\148.0.7778.217\Locales\es_FEMININE.pak remote=\Favorites\Chrome\Application\148.0.7778.217\Locales\es_FEMININE.pak
+2026-06-05T17:09:39 [INFO] Added link: Favorites\es_FEMININE.pak
+2026-06-05T17:09:39 [INFO] FsPutFile local=c:\Program Files\Google\Chrome\Application\148.0.7778.217\Locales\es_MASCULINE.pak remote=\Favorites\Chrome\Application\148.0.7778.217\Locales\es_MASCULINE.pak
+2026-06-05T17:09:39 [INFO] Added link: Favorites\es_MASCULINE.pak
+2026-06-05T17:09:39 [INFO] FsPutFile local=c:\Program Files\Google\Chrome\Application\148.0.7778.217\Locales\es_NEUTER.pak remote=\Favorites\Chrome\Application\148.0.7778.217\Locales\es_NEUTER.pak
+2026-06-05T17:09:39 [INFO] Added link: Favorites\es_NEUTER.pak
+2026-06-05T17:09:39 [INFO] FsPutFile local=c:\Program Files\Google\Chrome\Application\148.0.7778.217\Locales\et.pak remote=\Favorites\Chrome\Application\148.0.7778.217\Locales\et.pak
+2026-06-05T17:09:39 [INFO] Added link: Favorites\et.pak
+2026-06-05T17:09:39 [INFO] FsPutFile local=c:\Program Files\Google\Chrome\Application\148.0.7778.217\Locales\et_FEMININE.pak remote=\Favorites\Chrome\Application\148.0.7778.217\Locales\et_FEMININE.pak
+2026-06-05T17:09:39 [INFO] Added link: Favorites\et_FEMININE.pak
+2026-06-05T17:09:39 [INFO] FsPutFile local=c:\Program Files\Google\Chrome\Application\148.0.7778.217\Locales\et_MASCULINE.pak remote=\Favorites\Chrome\Application\148.0.7778.217\Locales\et_MASCULINE.pak
+2026-06-05T17:09:39 [INFO] Added link: Favorites\et_MASCULINE.pak
+2026-06-05T17:09:39 [INFO] FsPutFile local=c:\Program Files\Google\Chrome\Application\148.0.7778.217\Locales\et_NEUTER.pak remote=\Favorites\Chrome\Application\148.0.7778.217\Locales\et_NEUTER.pak
+2026-06-05T17:09:39 [INFO] Added link: Favorites\et_NEUTER.pak
+2026-06-05T17:09:39 [INFO] FsPutFile local=c:\Program Files\Google\Chrome\Application\148.0.7778.217\Locales\fa.pak remote=\Favorites\Chrome\Application\148.0.7778.217\Locales\fa.pak
+2026-06-05T17:09:39 [INFO] Added link: Favorites\fa.pak
+2026-06-05T17:09:39 [INFO] FsPutFile local=c:\Program Files\Google\Chrome\Application\148.0.7778.217\Locales\fa_FEMININE.pak remote=\Favorites\Chrome\Application\148.0.7778.217\Locales\fa_FEMININE.pak
+2026-06-05T17:09:39 [INFO] Added link: Favorites\fa_FEMININE.pak
+2026-06-05T17:09:39 [INFO] FsPutFile local=c:\Program Files\Google\Chrome\Application\148.0.7778.217\Locales\fa_MASCULINE.pak remote=\Favorites\Chrome\Application\148.0.7778.217\Locales\fa_MASCULINE.pak
+2026-06-05T17:09:40 [INFO] Added link: Favorites\fa_MASCULINE.pak
+2026-06-05T17:09:40 [INFO] FsPutFile local=c:\Program Files\Google\Chrome\Application\148.0.7778.217\Locales\fa_NEUTER.pak remote=\Favorites\Chrome\Application\148.0.7778.217\Locales\fa_NEUTER.pak
+2026-06-05T17:09:40 [INFO] Added link: Favorites\fa_NEUTER.pak
+2026-06-05T17:09:40 [INFO] FsPutFile local=c:\Program Files\Google\Chrome\Application\148.0.7778.217\Locales\fi.pak remote=\Favorites\Chrome\Application\148.0.7778.217\Locales\fi.pak
+2026-06-05T17:09:40 [INFO] Added link: Favorites\fi.pak
+2026-06-05T17:09:40 [INFO] FsPutFile local=c:\Program Files\Google\Chrome\Application\148.0.7778.217\Locales\fil.pak remote=\Favorites\Chrome\Application\148.0.7778.217\Locales\fil.pak
+2026-06-05T17:09:40 [INFO] Added link: Favorites\fil.pak
+2026-06-05T17:09:40 [INFO] FsPutFile local=c:\Program Files\Google\Chrome\Application\148.0.7778.217\Locales\fil_FEMININE.pak remote=\Favorites\Chrome\Application\148.0.7778.217\Locales\fil_FEMININE.pak
+2026-06-05T17:09:40 [INFO] Added link: Favorites\fil_FEMININE.pak
+2026-06-05T17:09:40 [INFO] FsPutFile local=c:\Program Files\Google\Chrome\Application\148.0.7778.217\Locales\fil_MASCULINE.pak remote=\Favorites\Chrome\Application\148.0.7778.217\Locales\fil_MASCULINE.pak
+2026-06-05T17:09:40 [INFO] Added link: Favorites\fil_MASCULINE.pak
+2026-06-05T17:09:40 [INFO] FsPutFile local=c:\Program Files\Google\Chrome\Application\148.0.7778.217\Locales\fil_NEUTER.pak remote=\Favorites\Chrome\Application\148.0.7778.217\Locales\fil_NEUTER.pak
+2026-06-05T17:09:41 [INFO] Added link: Favorites\fil_NEUTER.pak
+2026-06-05T17:09:41 [INFO] FsPutFile local=c:\Program Files\Google\Chrome\Application\148.0.7778.217\Locales\fi_FEMININE.pak remote=\Favorites\Chrome\Application\148.0.7778.217\Locales\fi_FEMININE.pak
+2026-06-05T17:09:41 [INFO] Added link: Favorites\fi_FEMININE.pak
+2026-06-05T17:09:41 [INFO] FsPutFile local=c:\Program Files\Google\Chrome\Application\148.0.7778.217\Locales\fi_MASCULINE.pak remote=\Favorites\Chrome\Application\148.0.7778.217\Locales\fi_MASCULINE.pak
+2026-06-05T17:09:41 [INFO] Added link: Favorites\fi_MASCULINE.pak
+2026-06-05T17:09:41 [INFO] FsPutFile local=c:\Program Files\Google\Chrome\Application\148.0.7778.217\Locales\fi_NEUTER.pak remote=\Favorites\Chrome\Application\148.0.7778.217\Locales\fi_NEUTER.pak
+2026-06-05T17:09:42 [INFO] Added link: Favorites\fi_NEUTER.pak
+2026-06-05T17:09:42 [INFO] FsPutFile local=c:\Program Files\Google\Chrome\Application\148.0.7778.217\Locales\fr.pak remote=\Favorites\Chrome\Application\148.0.7778.217\Locales\fr.pak
+2026-06-05T17:09:42 [INFO] Added link: Favorites\fr.pak
+2026-06-05T17:09:42 [INFO] FsPutFile local=c:\Program Files\Google\Chrome\Application\148.0.7778.217\Locales\fr_FEMININE.pak remote=\Favorites\Chrome\Application\148.0.7778.217\Locales\fr_FEMININE.pak
+2026-06-05T17:09:43 [INFO] Added link: Favorites\fr_FEMININE.pak
+2026-06-05T17:09:43 [INFO] FsPutFile local=c:\Program Files\Google\Chrome\Application\148.0.7778.217\Locales\fr_MASCULINE.pak remote=\Favorites\Chrome\Application\148.0.7778.217\Locales\fr_MASCULINE.pak
+2026-06-05T17:09:43 [INFO] Added link: Favorites\fr_MASCULINE.pak
+2026-06-05T17:09:43 [INFO] FsPutFile local=c:\Program Files\Google\Chrome\Application\148.0.7778.217\Locales\fr_NEUTER.pak remote=\Favorites\Chrome\Application\148.0.7778.217\Locales\fr_NEUTER.pak
+2026-06-05T17:09:43 [INFO] Added link: Favorites\fr_NEUTER.pak
+2026-06-05T17:09:43 [INFO] FsPutFile local=c:\Program Files\Google\Chrome\Application\148.0.7778.217\Locales\gu.pak remote=\Favorites\Chrome\Application\148.0.7778.217\Locales\gu.pak
+2026-06-05T17:09:43 [INFO] Added link: Favorites\gu.pak
+2026-06-05T17:09:43 [INFO] FsPutFile local=c:\Program Files\Google\Chrome\Application\148.0.7778.217\Locales\gu_FEMININE.pak remote=\Favorites\Chrome\Application\148.0.7778.217\Locales\gu_FEMININE.pak
+2026-06-05T17:09:43 [INFO] Added link: Favorites\gu_FEMININE.pak
+2026-06-05T17:09:43 [INFO] FsPutFile local=c:\Program Files\Google\Chrome\Application\148.0.7778.217\Locales\gu_MASCULINE.pak remote=\Favorites\Chrome\Application\148.0.7778.217\Locales\gu_MASCULINE.pak
+2026-06-05T17:09:43 [INFO] Added link: Favorites\gu_MASCULINE.pak
+2026-06-05T17:09:43 [INFO] FsPutFile local=c:\Program Files\Google\Chrome\Application\148.0.7778.217\Locales\gu_NEUTER.pak remote=\Favorites\Chrome\Application\148.0.7778.217\Locales\gu_NEUTER.pak
+2026-06-05T17:09:43 [INFO] Added link: Favorites\gu_NEUTER.pak
+2026-06-05T17:09:43 [INFO] FsPutFile local=c:\Program Files\Google\Chrome\Application\148.0.7778.217\Locales\he.pak remote=\Favorites\Chrome\Application\148.0.7778.217\Locales\he.pak
+2026-06-05T17:09:43 [INFO] Added link: Favorites\he.pak
+2026-06-05T17:09:43 [INFO] FsPutFile local=c:\Program Files\Google\Chrome\Application\148.0.7778.217\Locales\he_FEMININE.pak remote=\Favorites\Chrome\Application\148.0.7778.217\Locales\he_FEMININE.pak
+2026-06-05T17:09:44 [INFO] Added link: Favorites\he_FEMININE.pak
+2026-06-05T17:09:44 [INFO] FsPutFile local=c:\Program Files\Google\Chrome\Application\148.0.7778.217\Locales\he_MASCULINE.pak remote=\Favorites\Chrome\Application\148.0.7778.217\Locales\he_MASCULINE.pak
+2026-06-05T17:09:44 [INFO] Added link: Favorites\he_MASCULINE.pak
+2026-06-05T17:09:44 [INFO] FsPutFile local=c:\Program Files\Google\Chrome\Application\148.0.7778.217\Locales\he_NEUTER.pak remote=\Favorites\Chrome\Application\148.0.7778.217\Locales\he_NEUTER.pak
+2026-06-05T17:09:44 [INFO] Added link: Favorites\he_NEUTER.pak
+2026-06-05T17:09:44 [INFO] FsPutFile local=c:\Program Files\Google\Chrome\Application\148.0.7778.217\Locales\hi.pak remote=\Favorites\Chrome\Application\148.0.7778.217\Locales\hi.pak
+2026-06-05T17:09:44 [INFO] Added link: Favorites\hi.pak
+2026-06-05T17:09:44 [INFO] FsPutFile local=c:\Program Files\Google\Chrome\Application\148.0.7778.217\Locales\hi_FEMININE.pak remote=\Favorites\Chrome\Application\148.0.7778.217\Locales\hi_FEMININE.pak
+2026-06-05T17:09:44 [INFO] Added link: Favorites\hi_FEMININE.pak
+2026-06-05T17:09:44 [INFO] FsPutFile local=c:\Program Files\Google\Chrome\Application\148.0.7778.217\Locales\hi_MASCULINE.pak remote=\Favorites\Chrome\Application\148.0.7778.217\Locales\hi_MASCULINE.pak
+2026-06-05T17:09:44 [INFO] Added link: Favorites\hi_MASCULINE.pak
+2026-06-05T17:09:44 [INFO] FsPutFile local=c:\Program Files\Google\Chrome\Application\148.0.7778.217\Locales\hi_NEUTER.pak remote=\Favorites\Chrome\Application\148.0.7778.217\Locales\hi_NEUTER.pak
+2026-06-05T17:09:44 [INFO] Added link: Favorites\hi_NEUTER.pak
+2026-06-05T17:09:44 [INFO] FsPutFile local=c:\Program Files\Google\Chrome\Application\148.0.7778.217\Locales\hr.pak remote=\Favorites\Chrome\Application\148.0.7778.217\Locales\hr.pak
+2026-06-05T17:09:44 [INFO] Added link: Favorites\hr.pak
+2026-06-05T17:09:44 [INFO] FsPutFile local=c:\Program Files\Google\Chrome\Application\148.0.7778.217\Locales\hr_FEMININE.pak remote=\Favorites\Chrome\Application\148.0.7778.217\Locales\hr_FEMININE.pak
+2026-06-05T17:09:44 [INFO] Added link: Favorites\hr_FEMININE.pak
+2026-06-05T17:09:44 [INFO] FsPutFile local=c:\Program Files\Google\Chrome\Application\148.0.7778.217\Locales\hr_MASCULINE.pak remote=\Favorites\Chrome\Application\148.0.7778.217\Locales\hr_MASCULINE.pak
+2026-06-05T17:09:44 [INFO] Added link: Favorites\hr_MASCULINE.pak
+2026-06-05T17:09:44 [INFO] FsPutFile local=c:\Program Files\Google\Chrome\Application\148.0.7778.217\Locales\hr_NEUTER.pak remote=\Favorites\Chrome\Application\148.0.7778.217\Locales\hr_NEUTER.pak
+2026-06-05T17:09:45 [INFO] Added link: Favorites\hr_NEUTER.pak
+2026-06-05T17:09:45 [INFO] FsPutFile local=c:\Program Files\Google\Chrome\Application\148.0.7778.217\Locales\hu.pak remote=\Favorites\Chrome\Application\148.0.7778.217\Locales\hu.pak
+2026-06-05T17:09:45 [INFO] Added link: Favorites\hu.pak
+2026-06-05T17:09:45 [INFO] FsPutFile local=c:\Program Files\Google\Chrome\Application\148.0.7778.217\Locales\hu_FEMININE.pak remote=\Favorites\Chrome\Application\148.0.7778.217\Locales\hu_FEMININE.pak
+2026-06-05T17:09:45 [INFO] Added link: Favorites\hu_FEMININE.pak
+2026-06-05T17:09:45 [INFO] FsPutFile local=c:\Program Files\Google\Chrome\Application\148.0.7778.217\Locales\hu_MASCULINE.pak remote=\Favorites\Chrome\Application\148.0.7778.217\Locales\hu_MASCULINE.pak
+2026-06-05T17:09:45 [INFO] Added link: Favorites\hu_MASCULINE.pak
+2026-06-05T17:09:45 [INFO] FsPutFile local=c:\Program Files\Google\Chrome\Application\148.0.7778.217\Locales\hu_NEUTER.pak remote=\Favorites\Chrome\Application\148.0.7778.217\Locales\hu_NEUTER.pak
+2026-06-05T17:09:45 [INFO] Added link: Favorites\hu_NEUTER.pak
+2026-06-05T17:09:45 [INFO] FsPutFile local=c:\Program Files\Google\Chrome\Application\148.0.7778.217\Locales\id.pak remote=\Favorites\Chrome\Application\148.0.7778.217\Locales\id.pak
+2026-06-05T17:09:45 [INFO] Added link: Favorites\id.pak
+2026-06-05T17:09:45 [INFO] FsPutFile local=c:\Program Files\Google\Chrome\Application\148.0.7778.217\Locales\id_FEMININE.pak remote=\Favorites\Chrome\Application\148.0.7778.217\Locales\id_FEMININE.pak
+2026-06-05T17:09:45 [INFO] Added link: Favorites\id_FEMININE.pak
+2026-06-05T17:09:45 [INFO] FsPutFile local=c:\Program Files\Google\Chrome\Application\148.0.7778.217\Locales\id_MASCULINE.pak remote=\Favorites\Chrome\Application\148.0.7778.217\Locales\id_MASCULINE.pak
+2026-06-05T17:09:45 [INFO] Added link: Favorites\id_MASCULINE.pak
+2026-06-05T17:09:45 [INFO] FsPutFile local=c:\Program Files\Google\Chrome\Application\148.0.7778.217\Locales\id_NEUTER.pak remote=\Favorites\Chrome\Application\148.0.7778.217\Locales\id_NEUTER.pak
+2026-06-05T17:09:45 [INFO] Added link: Favorites\id_NEUTER.pak
+2026-06-05T17:09:45 [INFO] FsPutFile local=c:\Program Files\Google\Chrome\Application\148.0.7778.217\Locales\it.pak remote=\Favorites\Chrome\Application\148.0.7778.217\Locales\it.pak
+2026-06-05T17:09:46 [INFO] Added link: Favorites\it.pak
+2026-06-05T17:09:46 [INFO] FsPutFile local=c:\Program Files\Google\Chrome\Application\148.0.7778.217\Locales\it_FEMININE.pak remote=\Favorites\Chrome\Application\148.0.7778.217\Locales\it_FEMININE.pak
+2026-06-05T17:09:46 [INFO] Added link: Favorites\it_FEMININE.pak
+2026-06-05T17:09:46 [INFO] FsPutFile local=c:\Program Files\Google\Chrome\Application\148.0.7778.217\Locales\it_MASCULINE.pak remote=\Favorites\Chrome\Application\148.0.7778.217\Locales\it_MASCULINE.pak
+2026-06-05T17:09:46 [INFO] Added link: Favorites\it_MASCULINE.pak
+2026-06-05T17:09:46 [INFO] FsPutFile local=c:\Program Files\Google\Chrome\Application\148.0.7778.217\Locales\it_NEUTER.pak remote=\Favorites\Chrome\Application\148.0.7778.217\Locales\it_NEUTER.pak
+2026-06-05T17:09:46 [INFO] Added link: Favorites\it_NEUTER.pak
+2026-06-05T17:09:46 [INFO] FsPutFile local=c:\Program Files\Google\Chrome\Application\148.0.7778.217\Locales\ja.pak remote=\Favorites\Chrome\Application\148.0.7778.217\Locales\ja.pak
+2026-06-05T17:09:46 [INFO] Added link: Favorites\ja.pak
+2026-06-05T17:09:46 [INFO] FsPutFile local=c:\Program Files\Google\Chrome\Application\148.0.7778.217\Locales\ja_FEMININE.pak remote=\Favorites\Chrome\Application\148.0.7778.217\Locales\ja_FEMININE.pak
+2026-06-05T17:09:46 [INFO] Added link: Favorites\ja_FEMININE.pak
+2026-06-05T17:09:46 [INFO] FsPutFile local=c:\Program Files\Google\Chrome\Application\148.0.7778.217\Locales\ja_MASCULINE.pak remote=\Favorites\Chrome\Application\148.0.7778.217\Locales\ja_MASCULINE.pak
+2026-06-05T17:09:46 [INFO] Added link: Favorites\ja_MASCULINE.pak
+2026-06-05T17:09:46 [INFO] FsPutFile local=c:\Program Files\Google\Chrome\Application\148.0.7778.217\Locales\ja_NEUTER.pak remote=\Favorites\Chrome\Application\148.0.7778.217\Locales\ja_NEUTER.pak
+2026-06-05T17:09:46 [INFO] Added link: Favorites\ja_NEUTER.pak
+2026-06-05T17:09:46 [INFO] FsPutFile local=c:\Program Files\Google\Chrome\Application\148.0.7778.217\Locales\kn.pak remote=\Favorites\Chrome\Application\148.0.7778.217\Locales\kn.pak
+2026-06-05T17:09:47 [INFO] Added link: Favorites\kn.pak
+2026-06-05T17:09:47 [INFO] FsPutFile local=c:\Program Files\Google\Chrome\Application\148.0.7778.217\Locales\kn_FEMININE.pak remote=\Favorites\Chrome\Application\148.0.7778.217\Locales\kn_FEMININE.pak
+2026-06-05T17:09:47 [INFO] Added link: Favorites\kn_FEMININE.pak
+2026-06-05T17:09:47 [INFO] FsPutFile local=c:\Program Files\Google\Chrome\Application\148.0.7778.217\Locales\kn_MASCULINE.pak remote=\Favorites\Chrome\Application\148.0.7778.217\Locales\kn_MASCULINE.pak
+2026-06-05T17:09:47 [INFO] Added link: Favorites\kn_MASCULINE.pak
+2026-06-05T17:09:47 [INFO] FsPutFile local=c:\Program Files\Google\Chrome\Application\148.0.7778.217\Locales\kn_NEUTER.pak remote=\Favorites\Chrome\Application\148.0.7778.217\Locales\kn_NEUTER.pak
+2026-06-05T17:09:47 [INFO] Added link: Favorites\kn_NEUTER.pak
+2026-06-05T17:09:47 [INFO] FsPutFile local=c:\Program Files\Google\Chrome\Application\148.0.7778.217\Locales\ko.pak remote=\Favorites\Chrome\Application\148.0.7778.217\Locales\ko.pak
+2026-06-05T17:09:47 [INFO] Added link: Favorites\ko.pak
+2026-06-05T17:09:47 [INFO] FsPutFile local=c:\Program Files\Google\Chrome\Application\148.0.7778.217\Locales\ko_FEMININE.pak remote=\Favorites\Chrome\Application\148.0.7778.217\Locales\ko_FEMININE.pak
+2026-06-05T17:09:48 [INFO] Added link: Favorites\ko_FEMININE.pak
+2026-06-05T17:09:48 [INFO] FsPutFile local=c:\Program Files\Google\Chrome\Application\148.0.7778.217\Locales\ko_MASCULINE.pak remote=\Favorites\Chrome\Application\148.0.7778.217\Locales\ko_MASCULINE.pak
+2026-06-05T17:09:48 [INFO] Added link: Favorites\ko_MASCULINE.pak
+2026-06-05T17:09:48 [INFO] FsPutFile local=c:\Program Files\Google\Chrome\Application\148.0.7778.217\Locales\ko_NEUTER.pak remote=\Favorites\Chrome\Application\148.0.7778.217\Locales\ko_NEUTER.pak
+2026-06-05T17:09:48 [INFO] Added link: Favorites\ko_NEUTER.pak
+2026-06-05T17:09:48 [INFO] FsPutFile local=c:\Program Files\Google\Chrome\Application\148.0.7778.217\Locales\lt.pak remote=\Favorites\Chrome\Application\148.0.7778.217\Locales\lt.pak
+2026-06-05T17:09:48 [INFO] Added link: Favorites\lt.pak
+2026-06-05T17:09:48 [INFO] FsPutFile local=c:\Program Files\Google\Chrome\Application\148.0.7778.217\Locales\lt_FEMININE.pak remote=\Favorites\Chrome\Application\148.0.7778.217\Locales\lt_FEMININE.pak
+2026-06-05T17:09:48 [INFO] Added link: Favorites\lt_FEMININE.pak
+2026-06-05T17:09:48 [INFO] FsPutFile local=c:\Program Files\Google\Chrome\Application\148.0.7778.217\Locales\lt_MASCULINE.pak remote=\Favorites\Chrome\Application\148.0.7778.217\Locales\lt_MASCULINE.pak
+2026-06-05T17:09:48 [INFO] Added link: Favorites\lt_MASCULINE.pak
+2026-06-05T17:09:48 [INFO] FsPutFile local=c:\Program Files\Google\Chrome\Application\148.0.7778.217\Locales\lt_NEUTER.pak remote=\Favorites\Chrome\Application\148.0.7778.217\Locales\lt_NEUTER.pak
+2026-06-05T17:09:48 [INFO] Added link: Favorites\lt_NEUTER.pak
+2026-06-05T17:09:48 [INFO] FsPutFile local=c:\Program Files\Google\Chrome\Application\148.0.7778.217\Locales\lv.pak remote=\Favorites\Chrome\Application\148.0.7778.217\Locales\lv.pak
+2026-06-05T17:09:49 [INFO] Added link: Favorites\lv.pak
+2026-06-05T17:09:49 [INFO] FsPutFile local=c:\Program Files\Google\Chrome\Application\148.0.7778.217\Locales\lv_FEMININE.pak remote=\Favorites\Chrome\Application\148.0.7778.217\Locales\lv_FEMININE.pak
+2026-06-05T17:09:49 [INFO] Added link: Favorites\lv_FEMININE.pak
+2026-06-05T17:09:49 [INFO] FsPutFile local=c:\Program Files\Google\Chrome\Application\148.0.7778.217\Locales\lv_MASCULINE.pak remote=\Favorites\Chrome\Application\148.0.7778.217\Locales\lv_MASCULINE.pak
+2026-06-05T17:09:49 [INFO] Added link: Favorites\lv_MASCULINE.pak
+2026-06-05T17:09:49 [INFO] FsPutFile local=c:\Program Files\Google\Chrome\Application\148.0.7778.217\Locales\lv_NEUTER.pak remote=\Favorites\Chrome\Application\148.0.7778.217\Locales\lv_NEUTER.pak
+2026-06-05T17:09:49 [INFO] Added link: Favorites\lv_NEUTER.pak
+2026-06-05T17:09:49 [INFO] FsPutFile local=c:\Program Files\Google\Chrome\Application\148.0.7778.217\Locales\ml.pak remote=\Favorites\Chrome\Application\148.0.7778.217\Locales\ml.pak
+2026-06-05T17:09:49 [INFO] Added link: Favorites\ml.pak
+2026-06-05T17:09:49 [INFO] FsPutFile local=c:\Program Files\Google\Chrome\Application\148.0.7778.217\Locales\ml_FEMININE.pak remote=\Favorites\Chrome\Application\148.0.7778.217\Locales\ml_FEMININE.pak
+2026-06-05T17:09:49 [INFO] Added link: Favorites\ml_FEMININE.pak
+2026-06-05T17:09:49 [INFO] FsPutFile local=c:\Program Files\Google\Chrome\Application\148.0.7778.217\Locales\ml_MASCULINE.pak remote=\Favorites\Chrome\Application\148.0.7778.217\Locales\ml_MASCULINE.pak
+2026-06-05T17:09:49 [INFO] Added link: Favorites\ml_MASCULINE.pak
+2026-06-05T17:09:49 [INFO] FsPutFile local=c:\Program Files\Google\Chrome\Application\148.0.7778.217\Locales\ml_NEUTER.pak remote=\Favorites\Chrome\Application\148.0.7778.217\Locales\ml_NEUTER.pak
+2026-06-05T17:09:50 [INFO] Added link: Favorites\ml_NEUTER.pak
+2026-06-05T17:09:50 [INFO] FsPutFile local=c:\Program Files\Google\Chrome\Application\148.0.7778.217\Locales\mr.pak remote=\Favorites\Chrome\Application\148.0.7778.217\Locales\mr.pak
+2026-06-05T17:09:50 [INFO] Added link: Favorites\mr.pak
+2026-06-05T17:09:50 [INFO] FsPutFile local=c:\Program Files\Google\Chrome\Application\148.0.7778.217\Locales\mr_FEMININE.pak remote=\Favorites\Chrome\Application\148.0.7778.217\Locales\mr_FEMININE.pak
+2026-06-05T17:09:50 [INFO] Added link: Favorites\mr_FEMININE.pak
+2026-06-05T17:09:50 [INFO] FsPutFile local=c:\Program Files\Google\Chrome\Application\148.0.7778.217\Locales\mr_MASCULINE.pak remote=\Favorites\Chrome\Application\148.0.7778.217\Locales\mr_MASCULINE.pak
+2026-06-05T17:09:50 [INFO] Added link: Favorites\mr_MASCULINE.pak
+2026-06-05T17:09:50 [INFO] FsPutFile local=c:\Program Files\Google\Chrome\Application\148.0.7778.217\Locales\mr_NEUTER.pak remote=\Favorites\Chrome\Application\148.0.7778.217\Locales\mr_NEUTER.pak
+2026-06-05T17:09:50 [INFO] Added link: Favorites\mr_NEUTER.pak
+2026-06-05T17:09:50 [INFO] FsPutFile local=c:\Program Files\Google\Chrome\Application\148.0.7778.217\Locales\ms.pak remote=\Favorites\Chrome\Application\148.0.7778.217\Locales\ms.pak
+2026-06-05T17:09:51 [INFO] Added link: Favorites\ms.pak
+2026-06-05T17:09:51 [INFO] FsPutFile local=c:\Program Files\Google\Chrome\Application\148.0.7778.217\Locales\ms_FEMININE.pak remote=\Favorites\Chrome\Application\148.0.7778.217\Locales\ms_FEMININE.pak
+2026-06-05T17:09:51 [INFO] Added link: Favorites\ms_FEMININE.pak
+2026-06-05T17:09:51 [INFO] FsPutFile local=c:\Program Files\Google\Chrome\Application\148.0.7778.217\Locales\ms_MASCULINE.pak remote=\Favorites\Chrome\Application\148.0.7778.217\Locales\ms_MASCULINE.pak
+2026-06-05T17:09:51 [INFO] Added link: Favorites\ms_MASCULINE.pak
+2026-06-05T17:09:51 [INFO] FsPutFile local=c:\Program Files\Google\Chrome\Application\148.0.7778.217\Locales\ms_NEUTER.pak remote=\Favorites\Chrome\Application\148.0.7778.217\Locales\ms_NEUTER.pak
+2026-06-05T17:09:51 [INFO] Added link: Favorites\ms_NEUTER.pak
+2026-06-05T17:09:51 [INFO] FsPutFile local=c:\Program Files\Google\Chrome\Application\148.0.7778.217\Locales\nb.pak remote=\Favorites\Chrome\Application\148.0.7778.217\Locales\nb.pak
+2026-06-05T17:09:51 [INFO] Added link: Favorites\nb.pak
+2026-06-05T17:09:51 [INFO] FsPutFile local=c:\Program Files\Google\Chrome\Application\148.0.7778.217\Locales\nb_FEMININE.pak remote=\Favorites\Chrome\Application\148.0.7778.217\Locales\nb_FEMININE.pak
+2026-06-05T17:09:51 [INFO] Added link: Favorites\nb_FEMININE.pak
+2026-06-05T17:09:51 [INFO] FsPutFile local=c:\Program Files\Google\Chrome\Application\148.0.7778.217\Locales\nb_MASCULINE.pak remote=\Favorites\Chrome\Application\148.0.7778.217\Locales\nb_MASCULINE.pak
+2026-06-05T17:09:51 [INFO] Added link: Favorites\nb_MASCULINE.pak
+2026-06-05T17:09:51 [INFO] FsPutFile local=c:\Program Files\Google\Chrome\Application\148.0.7778.217\Locales\nb_NEUTER.pak remote=\Favorites\Chrome\Application\148.0.7778.217\Locales\nb_NEUTER.pak
+2026-06-05T17:09:52 [INFO] Added link: Favorites\nb_NEUTER.pak
+2026-06-05T17:09:52 [INFO] FsPutFile local=c:\Program Files\Google\Chrome\Application\148.0.7778.217\Locales\nl.pak remote=\Favorites\Chrome\Application\148.0.7778.217\Locales\nl.pak
+2026-06-05T17:09:52 [INFO] Added link: Favorites\nl.pak
+2026-06-05T17:09:52 [INFO] FsPutFile local=c:\Program Files\Google\Chrome\Application\148.0.7778.217\Locales\nl_FEMININE.pak remote=\Favorites\Chrome\Application\148.0.7778.217\Locales\nl_FEMININE.pak
+2026-06-05T17:09:52 [INFO] Added link: Favorites\nl_FEMININE.pak
+2026-06-05T17:09:52 [INFO] FsPutFile local=c:\Program Files\Google\Chrome\Application\148.0.7778.217\Locales\nl_MASCULINE.pak remote=\Favorites\Chrome\Application\148.0.7778.217\Locales\nl_MASCULINE.pak
+2026-06-05T17:09:52 [INFO] Added link: Favorites\nl_MASCULINE.pak
+2026-06-05T17:09:52 [INFO] FsPutFile local=c:\Program Files\Google\Chrome\Application\148.0.7778.217\Locales\nl_NEUTER.pak remote=\Favorites\Chrome\Application\148.0.7778.217\Locales\nl_NEUTER.pak
+2026-06-05T17:09:52 [INFO] Added link: Favorites\nl_NEUTER.pak
+2026-06-05T17:09:52 [INFO] FsPutFile local=c:\Program Files\Google\Chrome\Application\148.0.7778.217\Locales\pl.pak remote=\Favorites\Chrome\Application\148.0.7778.217\Locales\pl.pak
+2026-06-05T17:09:52 [INFO] Added link: Favorites\pl.pak
+2026-06-05T17:09:52 [INFO] FsPutFile local=c:\Program Files\Google\Chrome\Application\148.0.7778.217\Locales\pl_FEMININE.pak remote=\Favorites\Chrome\Application\148.0.7778.217\Locales\pl_FEMININE.pak
+2026-06-05T17:09:53 [INFO] Added link: Favorites\pl_FEMININE.pak
+2026-06-05T17:09:53 [INFO] FsPutFile local=c:\Program Files\Google\Chrome\Application\148.0.7778.217\Locales\pl_MASCULINE.pak remote=\Favorites\Chrome\Application\148.0.7778.217\Locales\pl_MASCULINE.pak
+2026-06-05T17:09:53 [INFO] Added link: Favorites\pl_MASCULINE.pak
+2026-06-05T17:09:53 [INFO] FsPutFile local=c:\Program Files\Google\Chrome\Application\148.0.7778.217\Locales\pl_NEUTER.pak remote=\Favorites\Chrome\Application\148.0.7778.217\Locales\pl_NEUTER.pak
+2026-06-05T17:09:53 [INFO] Added link: Favorites\pl_NEUTER.pak
+2026-06-05T17:09:53 [INFO] FsPutFile local=c:\Program Files\Google\Chrome\Application\148.0.7778.217\Locales\pt-BR.pak remote=\Favorites\Chrome\Application\148.0.7778.217\Locales\pt-BR.pak
+2026-06-05T17:09:53 [INFO] Added link: Favorites\pt-BR.pak
+2026-06-05T17:09:53 [INFO] FsPutFile local=c:\Program Files\Google\Chrome\Application\148.0.7778.217\Locales\pt-BR_FEMININE.pak remote=\Favorites\Chrome\Application\148.0.7778.217\Locales\pt-BR_FEMININE.pak
+2026-06-05T17:09:53 [INFO] Added link: Favorites\pt-BR_FEMININE.pak
+2026-06-05T17:09:53 [INFO] FsPutFile local=c:\Program Files\Google\Chrome\Application\148.0.7778.217\Locales\pt-BR_MASCULINE.pak remote=\Favorites\Chrome\Application\148.0.7778.217\Locales\pt-BR_MASCULINE.pak
+2026-06-05T17:09:53 [INFO] Added link: Favorites\pt-BR_MASCULINE.pak
+2026-06-05T17:09:53 [INFO] FsPutFile local=c:\Program Files\Google\Chrome\Application\148.0.7778.217\Locales\pt-BR_NEUTER.pak remote=\Favorites\Chrome\Application\148.0.7778.217\Locales\pt-BR_NEUTER.pak
+2026-06-05T17:09:54 [INFO] Added link: Favorites\pt-BR_NEUTER.pak
+2026-06-05T17:09:54 [INFO] FsPutFile local=c:\Program Files\Google\Chrome\Application\148.0.7778.217\Locales\pt-PT.pak remote=\Favorites\Chrome\Application\148.0.7778.217\Locales\pt-PT.pak
+2026-06-05T17:09:54 [INFO] Added link: Favorites\pt-PT.pak
+2026-06-05T17:09:54 [INFO] FsPutFile local=c:\Program Files\Google\Chrome\Application\148.0.7778.217\Locales\pt-PT_FEMININE.pak remote=\Favorites\Chrome\Application\148.0.7778.217\Locales\pt-PT_FEMININE.pak
+2026-06-05T17:09:54 [INFO] Added link: Favorites\pt-PT_FEMININE.pak
+2026-06-05T17:09:54 [INFO] FsPutFile local=c:\Program Files\Google\Chrome\Application\148.0.7778.217\Locales\pt-PT_MASCULINE.pak remote=\Favorites\Chrome\Application\148.0.7778.217\Locales\pt-PT_MASCULINE.pak
+2026-06-05T17:09:54 [INFO] Added link: Favorites\pt-PT_MASCULINE.pak
+2026-06-05T17:09:54 [INFO] FsPutFile local=c:\Program Files\Google\Chrome\Application\148.0.7778.217\Locales\pt-PT_NEUTER.pak remote=\Favorites\Chrome\Application\148.0.7778.217\Locales\pt-PT_NEUTER.pak
+2026-06-05T17:09:54 [INFO] Added link: Favorites\pt-PT_NEUTER.pak
+2026-06-05T17:09:54 [INFO] FsPutFile local=c:\Program Files\Google\Chrome\Application\148.0.7778.217\Locales\ro.pak remote=\Favorites\Chrome\Application\148.0.7778.217\Locales\ro.pak
+2026-06-05T17:09:55 [INFO] Added link: Favorites\ro.pak
+2026-06-05T17:09:55 [INFO] FsPutFile local=c:\Program Files\Google\Chrome\Application\148.0.7778.217\Locales\ro_FEMININE.pak remote=\Favorites\Chrome\Application\148.0.7778.217\Locales\ro_FEMININE.pak
+2026-06-05T17:09:55 [INFO] Added link: Favorites\ro_FEMININE.pak
+2026-06-05T17:09:55 [INFO] FsPutFile local=c:\Program Files\Google\Chrome\Application\148.0.7778.217\Locales\ro_MASCULINE.pak remote=\Favorites\Chrome\Application\148.0.7778.217\Locales\ro_MASCULINE.pak
+2026-06-05T17:09:55 [INFO] Added link: Favorites\ro_MASCULINE.pak
+2026-06-05T17:09:55 [INFO] FsPutFile local=c:\Program Files\Google\Chrome\Application\148.0.7778.217\Locales\ro_NEUTER.pak remote=\Favorites\Chrome\Application\148.0.7778.217\Locales\ro_NEUTER.pak
+2026-06-05T17:09:55 [INFO] Added link: Favorites\ro_NEUTER.pak
+2026-06-05T17:09:55 [INFO] FsPutFile local=c:\Program Files\Google\Chrome\Application\148.0.7778.217\Locales\ru.pak remote=\Favorites\Chrome\Application\148.0.7778.217\Locales\ru.pak
+2026-06-05T17:09:56 [INFO] Added link: Favorites\ru.pak
+2026-06-05T17:09:56 [INFO] FsPutFile local=c:\Program Files\Google\Chrome\Application\148.0.7778.217\Locales\ru_FEMININE.pak remote=\Favorites\Chrome\Application\148.0.7778.217\Locales\ru_FEMININE.pak
+2026-06-05T17:09:56 [INFO] Added link: Favorites\ru_FEMININE.pak
+2026-06-05T17:09:56 [INFO] FsPutFile local=c:\Program Files\Google\Chrome\Application\148.0.7778.217\Locales\ru_MASCULINE.pak remote=\Favorites\Chrome\Application\148.0.7778.217\Locales\ru_MASCULINE.pak
+2026-06-05T17:09:56 [INFO] Added link: Favorites\ru_MASCULINE.pak
+2026-06-05T17:09:56 [INFO] FsPutFile local=c:\Program Files\Google\Chrome\Application\148.0.7778.217\Locales\ru_NEUTER.pak remote=\Favorites\Chrome\Application\148.0.7778.217\Locales\ru_NEUTER.pak
+2026-06-05T17:09:56 [INFO] Added link: Favorites\ru_NEUTER.pak
+2026-06-05T17:09:56 [INFO] FsPutFile local=c:\Program Files\Google\Chrome\Application\148.0.7778.217\Locales\sk.pak remote=\Favorites\Chrome\Application\148.0.7778.217\Locales\sk.pak
+2026-06-05T17:09:56 [INFO] Added link: Favorites\sk.pak
+2026-06-05T17:09:56 [INFO] FsPutFile local=c:\Program Files\Google\Chrome\Application\148.0.7778.217\Locales\sk_FEMININE.pak remote=\Favorites\Chrome\Application\148.0.7778.217\Locales\sk_FEMININE.pak
+2026-06-05T17:09:57 [INFO] Added link: Favorites\sk_FEMININE.pak
+2026-06-05T17:09:57 [INFO] FsPutFile local=c:\Program Files\Google\Chrome\Application\148.0.7778.217\Locales\sk_MASCULINE.pak remote=\Favorites\Chrome\Application\148.0.7778.217\Locales\sk_MASCULINE.pak
+2026-06-05T17:09:57 [INFO] Added link: Favorites\sk_MASCULINE.pak
+2026-06-05T17:09:57 [INFO] FsPutFile local=c:\Program Files\Google\Chrome\Application\148.0.7778.217\Locales\sk_NEUTER.pak remote=\Favorites\Chrome\Application\148.0.7778.217\Locales\sk_NEUTER.pak
+2026-06-05T17:09:57 [INFO] Added link: Favorites\sk_NEUTER.pak
+2026-06-05T17:09:57 [INFO] FsPutFile local=c:\Program Files\Google\Chrome\Application\148.0.7778.217\Locales\sl.pak remote=\Favorites\Chrome\Application\148.0.7778.217\Locales\sl.pak
+2026-06-05T17:09:57 [INFO] Added link: Favorites\sl.pak
+2026-06-05T17:09:57 [INFO] FsPutFile local=c:\Program Files\Google\Chrome\Application\148.0.7778.217\Locales\sl_FEMININE.pak remote=\Favorites\Chrome\Application\148.0.7778.217\Locales\sl_FEMININE.pak
+2026-06-05T17:09:57 [INFO] Added link: Favorites\sl_FEMININE.pak
+2026-06-05T17:09:57 [INFO] FsPutFile local=c:\Program Files\Google\Chrome\Application\148.0.7778.217\Locales\sl_MASCULINE.pak remote=\Favorites\Chrome\Application\148.0.7778.217\Locales\sl_MASCULINE.pak
+2026-06-05T17:09:57 [INFO] Added link: Favorites\sl_MASCULINE.pak
+2026-06-05T17:09:57 [INFO] FsPutFile local=c:\Program Files\Google\Chrome\Application\148.0.7778.217\Locales\sl_NEUTER.pak remote=\Favorites\Chrome\Application\148.0.7778.217\Locales\sl_NEUTER.pak
+2026-06-05T17:09:58 [INFO] Added link: Favorites\sl_NEUTER.pak
+2026-06-05T17:09:58 [INFO] FsPutFile local=c:\Program Files\Google\Chrome\Application\148.0.7778.217\Locales\sr.pak remote=\Favorites\Chrome\Application\148.0.7778.217\Locales\sr.pak
+2026-06-05T17:09:58 [INFO] Added link: Favorites\sr.pak
+2026-06-05T17:09:58 [INFO] FsPutFile local=c:\Program Files\Google\Chrome\Application\148.0.7778.217\Locales\sr_FEMININE.pak remote=\Favorites\Chrome\Application\148.0.7778.217\Locales\sr_FEMININE.pak
+2026-06-05T17:09:58 [INFO] Added link: Favorites\sr_FEMININE.pak
+2026-06-05T17:09:58 [INFO] FsPutFile local=c:\Program Files\Google\Chrome\Application\148.0.7778.217\Locales\sr_MASCULINE.pak remote=\Favorites\Chrome\Application\148.0.7778.217\Locales\sr_MASCULINE.pak
+2026-06-05T17:09:58 [INFO] Added link: Favorites\sr_MASCULINE.pak
+2026-06-05T17:09:58 [INFO] FsPutFile local=c:\Program Files\Google\Chrome\Application\148.0.7778.217\Locales\sr_NEUTER.pak remote=\Favorites\Chrome\Application\148.0.7778.217\Locales\sr_NEUTER.pak
+2026-06-05T17:09:58 [INFO] Added link: Favorites\sr_NEUTER.pak
+2026-06-05T17:09:58 [INFO] FsPutFile local=c:\Program Files\Google\Chrome\Application\148.0.7778.217\Locales\sv.pak remote=\Favorites\Chrome\Application\148.0.7778.217\Locales\sv.pak
+2026-06-05T17:09:58 [INFO] Added link: Favorites\sv.pak
+2026-06-05T17:09:58 [INFO] FsPutFile local=c:\Program Files\Google\Chrome\Application\148.0.7778.217\Locales\sv_FEMININE.pak remote=\Favorites\Chrome\Application\148.0.7778.217\Locales\sv_FEMININE.pak
+2026-06-05T17:09:59 [INFO] Added link: Favorites\sv_FEMININE.pak
+2026-06-05T17:09:59 [INFO] FsPutFile local=c:\Program Files\Google\Chrome\Application\148.0.7778.217\Locales\sv_MASCULINE.pak remote=\Favorites\Chrome\Application\148.0.7778.217\Locales\sv_MASCULINE.pak
+2026-06-05T17:09:59 [INFO] Added link: Favorites\sv_MASCULINE.pak
+2026-06-05T17:09:59 [INFO] FsPutFile local=c:\Program Files\Google\Chrome\Application\148.0.7778.217\Locales\sv_NEUTER.pak remote=\Favorites\Chrome\Application\148.0.7778.217\Locales\sv_NEUTER.pak
+2026-06-05T17:09:59 [INFO] Added link: Favorites\sv_NEUTER.pak
+2026-06-05T17:09:59 [INFO] FsPutFile local=c:\Program Files\Google\Chrome\Application\148.0.7778.217\Locales\sw.pak remote=\Favorites\Chrome\Application\148.0.7778.217\Locales\sw.pak
+2026-06-05T17:09:59 [INFO] Added link: Favorites\sw.pak
+2026-06-05T17:09:59 [INFO] FsPutFile local=c:\Program Files\Google\Chrome\Application\148.0.7778.217\Locales\sw_FEMININE.pak remote=\Favorites\Chrome\Application\148.0.7778.217\Locales\sw_FEMININE.pak
+2026-06-05T17:09:59 [INFO] Added link: Favorites\sw_FEMININE.pak
+2026-06-05T17:09:59 [INFO] FsPutFile local=c:\Program Files\Google\Chrome\Application\148.0.7778.217\Locales\sw_MASCULINE.pak remote=\Favorites\Chrome\Application\148.0.7778.217\Locales\sw_MASCULINE.pak
+2026-06-05T17:10:00 [INFO] Added link: Favorites\sw_MASCULINE.pak
+2026-06-05T17:10:00 [INFO] FsPutFile local=c:\Program Files\Google\Chrome\Application\148.0.7778.217\Locales\sw_NEUTER.pak remote=\Favorites\Chrome\Application\148.0.7778.217\Locales\sw_NEUTER.pak
+2026-06-05T17:10:00 [INFO] Added link: Favorites\sw_NEUTER.pak
+2026-06-05T17:10:00 [INFO] FsPutFile local=c:\Program Files\Google\Chrome\Application\148.0.7778.217\Locales\ta.pak remote=\Favorites\Chrome\Application\148.0.7778.217\Locales\ta.pak
+2026-06-05T17:10:00 [INFO] Added link: Favorites\ta.pak
+2026-06-05T17:10:00 [INFO] FsPutFile local=c:\Program Files\Google\Chrome\Application\148.0.7778.217\Locales\ta_FEMININE.pak remote=\Favorites\Chrome\Application\148.0.7778.217\Locales\ta_FEMININE.pak
+2026-06-05T17:10:00 [INFO] Added link: Favorites\ta_FEMININE.pak
+2026-06-05T17:10:00 [INFO] FsPutFile local=c:\Program Files\Google\Chrome\Application\148.0.7778.217\Locales\ta_MASCULINE.pak remote=\Favorites\Chrome\Application\148.0.7778.217\Locales\ta_MASCULINE.pak
+2026-06-05T17:10:00 [INFO] Added link: Favorites\ta_MASCULINE.pak
+2026-06-05T17:10:00 [INFO] FsPutFile local=c:\Program Files\Google\Chrome\Application\148.0.7778.217\Locales\ta_NEUTER.pak remote=\Favorites\Chrome\Application\148.0.7778.217\Locales\ta_NEUTER.pak
+2026-06-05T17:10:01 [INFO] Added link: Favorites\ta_NEUTER.pak
+2026-06-05T17:10:01 [INFO] FsPutFile local=c:\Program Files\Google\Chrome\Application\148.0.7778.217\Locales\te.pak remote=\Favorites\Chrome\Application\148.0.7778.217\Locales\te.pak
+2026-06-05T17:10:01 [INFO] Added link: Favorites\te.pak
+2026-06-05T17:10:01 [INFO] FsPutFile local=c:\Program Files\Google\Chrome\Application\148.0.7778.217\Locales\te_FEMININE.pak remote=\Favorites\Chrome\Application\148.0.7778.217\Locales\te_FEMININE.pak
+2026-06-05T17:10:01 [INFO] Added link: Favorites\te_FEMININE.pak
+2026-06-05T17:10:01 [INFO] FsPutFile local=c:\Program Files\Google\Chrome\Application\148.0.7778.217\Locales\te_MASCULINE.pak remote=\Favorites\Chrome\Application\148.0.7778.217\Locales\te_MASCULINE.pak
+2026-06-05T17:10:01 [INFO] Added link: Favorites\te_MASCULINE.pak
+2026-06-05T17:10:01 [INFO] FsPutFile local=c:\Program Files\Google\Chrome\Application\148.0.7778.217\Locales\te_NEUTER.pak remote=\Favorites\Chrome\Application\148.0.7778.217\Locales\te_NEUTER.pak
+2026-06-05T17:10:01 [INFO] Added link: Favorites\te_NEUTER.pak
+2026-06-05T17:10:01 [INFO] FsPutFile local=c:\Program Files\Google\Chrome\Application\148.0.7778.217\Locales\th.pak remote=\Favorites\Chrome\Application\148.0.7778.217\Locales\th.pak
+2026-06-05T17:10:02 [INFO] Added link: Favorites\th.pak
+2026-06-05T17:10:02 [INFO] FsPutFile local=c:\Program Files\Google\Chrome\Application\148.0.7778.217\Locales\th_FEMININE.pak remote=\Favorites\Chrome\Application\148.0.7778.217\Locales\th_FEMININE.pak
+2026-06-05T17:10:02 [INFO] Added link: Favorites\th_FEMININE.pak
+2026-06-05T17:10:02 [INFO] FsPutFile local=c:\Program Files\Google\Chrome\Application\148.0.7778.217\Locales\th_MASCULINE.pak remote=\Favorites\Chrome\Application\148.0.7778.217\Locales\th_MASCULINE.pak
+2026-06-05T17:10:02 [INFO] Added link: Favorites\th_MASCULINE.pak
+2026-06-05T17:10:02 [INFO] FsPutFile local=c:\Program Files\Google\Chrome\Application\148.0.7778.217\Locales\th_NEUTER.pak remote=\Favorites\Chrome\Application\148.0.7778.217\Locales\th_NEUTER.pak
+2026-06-05T17:10:02 [INFO] Added link: Favorites\th_NEUTER.pak
+2026-06-05T17:10:02 [INFO] FsPutFile local=c:\Program Files\Google\Chrome\Application\148.0.7778.217\Locales\tr.pak remote=\Favorites\Chrome\Application\148.0.7778.217\Locales\tr.pak
+2026-06-05T17:10:02 [INFO] Added link: Favorites\tr.pak
+2026-06-05T17:10:02 [INFO] FsPutFile local=c:\Program Files\Google\Chrome\Application\148.0.7778.217\Locales\tr_FEMININE.pak remote=\Favorites\Chrome\Application\148.0.7778.217\Locales\tr_FEMININE.pak
+2026-06-05T17:10:02 [INFO] Added link: Favorites\tr_FEMININE.pak
+2026-06-05T17:10:02 [INFO] FsPutFile local=c:\Program Files\Google\Chrome\Application\148.0.7778.217\Locales\tr_MASCULINE.pak remote=\Favorites\Chrome\Application\148.0.7778.217\Locales\tr_MASCULINE.pak
+2026-06-05T17:10:03 [INFO] Added link: Favorites\tr_MASCULINE.pak
+2026-06-05T17:10:03 [INFO] FsPutFile local=c:\Program Files\Google\Chrome\Application\148.0.7778.217\Locales\tr_NEUTER.pak remote=\Favorites\Chrome\Application\148.0.7778.217\Locales\tr_NEUTER.pak
+2026-06-05T17:10:03 [INFO] Added link: Favorites\tr_NEUTER.pak
+2026-06-05T17:10:03 [INFO] FsPutFile local=c:\Program Files\Google\Chrome\Application\148.0.7778.217\Locales\uk.pak remote=\Favorites\Chrome\Application\148.0.7778.217\Locales\uk.pak
+2026-06-05T17:10:03 [INFO] Added link: Favorites\uk.pak
+2026-06-05T17:10:03 [INFO] FsPutFile local=c:\Program Files\Google\Chrome\Application\148.0.7778.217\Locales\uk_FEMININE.pak remote=\Favorites\Chrome\Application\148.0.7778.217\Locales\uk_FEMININE.pak
+2026-06-05T17:10:03 [INFO] Added link: Favorites\uk_FEMININE.pak
+2026-06-05T17:10:03 [INFO] FsPutFile local=c:\Program Files\Google\Chrome\Application\148.0.7778.217\Locales\uk_MASCULINE.pak remote=\Favorites\Chrome\Application\148.0.7778.217\Locales\uk_MASCULINE.pak
+2026-06-05T17:10:03 [INFO] Added link: Favorites\uk_MASCULINE.pak
+2026-06-05T17:10:03 [INFO] FsPutFile local=c:\Program Files\Google\Chrome\Application\148.0.7778.217\Locales\uk_NEUTER.pak remote=\Favorites\Chrome\Application\148.0.7778.217\Locales\uk_NEUTER.pak
+2026-06-05T17:10:03 [INFO] Added link: Favorites\uk_NEUTER.pak
+2026-06-05T17:10:03 [INFO] FsPutFile local=c:\Program Files\Google\Chrome\Application\148.0.7778.217\Locales\ur.pak remote=\Favorites\Chrome\Application\148.0.7778.217\Locales\ur.pak
+2026-06-05T17:10:04 [INFO] Added link: Favorites\ur.pak
+2026-06-05T17:10:04 [INFO] FsPutFile local=c:\Program Files\Google\Chrome\Application\148.0.7778.217\Locales\ur_FEMININE.pak remote=\Favorites\Chrome\Application\148.0.7778.217\Locales\ur_FEMININE.pak
+2026-06-05T17:10:04 [INFO] Added link: Favorites\ur_FEMININE.pak
+2026-06-05T17:10:04 [INFO] FsPutFile local=c:\Program Files\Google\Chrome\Application\148.0.7778.217\Locales\ur_MASCULINE.pak remote=\Favorites\Chrome\Application\148.0.7778.217\Locales\ur_MASCULINE.pak
+2026-06-05T17:10:04 [INFO] Added link: Favorites\ur_MASCULINE.pak
+2026-06-05T17:10:04 [INFO] FsPutFile local=c:\Program Files\Google\Chrome\Application\148.0.7778.217\Locales\ur_NEUTER.pak remote=\Favorites\Chrome\Application\148.0.7778.217\Locales\ur_NEUTER.pak
+2026-06-05T17:10:04 [INFO] Added link: Favorites\ur_NEUTER.pak
+2026-06-05T17:10:04 [INFO] FsPutFile local=c:\Program Files\Google\Chrome\Application\148.0.7778.217\Locales\vi.pak remote=\Favorites\Chrome\Application\148.0.7778.217\Locales\vi.pak
+2026-06-05T17:10:04 [INFO] Added link: Favorites\vi.pak
+2026-06-05T17:10:04 [INFO] FsPutFile local=c:\Program Files\Google\Chrome\Application\148.0.7778.217\Locales\vi_FEMININE.pak remote=\Favorites\Chrome\Application\148.0.7778.217\Locales\vi_FEMININE.pak
+2026-06-05T17:10:04 [INFO] Added link: Favorites\vi_FEMININE.pak
+2026-06-05T17:10:04 [INFO] FsPutFile local=c:\Program Files\Google\Chrome\Application\148.0.7778.217\Locales\vi_MASCULINE.pak remote=\Favorites\Chrome\Application\148.0.7778.217\Locales\vi_MASCULINE.pak
+2026-06-05T17:10:05 [INFO] Added link: Favorites\vi_MASCULINE.pak
+2026-06-05T17:10:05 [INFO] FsPutFile local=c:\Program Files\Google\Chrome\Application\148.0.7778.217\Locales\vi_NEUTER.pak remote=\Favorites\Chrome\Application\148.0.7778.217\Locales\vi_NEUTER.pak
+2026-06-05T17:10:05 [INFO] Added link: Favorites\vi_NEUTER.pak
+2026-06-05T17:10:05 [INFO] FsPutFile local=c:\Program Files\Google\Chrome\Application\148.0.7778.217\Locales\zh-CN.pak remote=\Favorites\Chrome\Application\148.0.7778.217\Locales\zh-CN.pak
+2026-06-05T17:10:05 [INFO] Added link: Favorites\zh-CN.pak
+2026-06-05T17:10:05 [INFO] FsPutFile local=c:\Program Files\Google\Chrome\Application\148.0.7778.217\Locales\zh-CN_FEMININE.pak remote=\Favorites\Chrome\Application\148.0.7778.217\Locales\zh-CN_FEMININE.pak
+2026-06-05T17:10:05 [INFO] Added link: Favorites\zh-CN_FEMININE.pak
+2026-06-05T17:10:05 [INFO] FsPutFile local=c:\Program Files\Google\Chrome\Application\148.0.7778.217\Locales\zh-CN_MASCULINE.pak remote=\Favorites\Chrome\Application\148.0.7778.217\Locales\zh-CN_MASCULINE.pak
+2026-06-05T17:10:05 [INFO] Added link: Favorites\zh-CN_MASCULINE.pak
+2026-06-05T17:10:05 [INFO] FsPutFile local=c:\Program Files\Google\Chrome\Application\148.0.7778.217\Locales\zh-CN_NEUTER.pak remote=\Favorites\Chrome\Application\148.0.7778.217\Locales\zh-CN_NEUTER.pak
+2026-06-05T17:10:06 [INFO] Added link: Favorites\zh-CN_NEUTER.pak
+2026-06-05T17:10:06 [INFO] FsPutFile local=c:\Program Files\Google\Chrome\Application\148.0.7778.217\Locales\zh-TW.pak remote=\Favorites\Chrome\Application\148.0.7778.217\Locales\zh-TW.pak
+2026-06-05T17:10:06 [INFO] Added link: Favorites\zh-TW.pak
+2026-06-05T17:10:06 [INFO] FsPutFile local=c:\Program Files\Google\Chrome\Application\148.0.7778.217\Locales\zh-TW_FEMININE.pak remote=\Favorites\Chrome\Application\148.0.7778.217\Locales\zh-TW_FEMININE.pak
+2026-06-05T17:10:06 [INFO] Added link: Favorites\zh-TW_FEMININE.pak
+2026-06-05T17:10:06 [INFO] FsPutFile local=c:\Program Files\Google\Chrome\Application\148.0.7778.217\Locales\zh-TW_MASCULINE.pak remote=\Favorites\Chrome\Application\148.0.7778.217\Locales\zh-TW_MASCULINE.pak
+2026-06-05T17:10:06 [INFO] Added link: Favorites\zh-TW_MASCULINE.pak
+2026-06-05T17:10:06 [INFO] FsPutFile local=c:\Program Files\Google\Chrome\Application\148.0.7778.217\Locales\zh-TW_NEUTER.pak remote=\Favorites\Chrome\Application\148.0.7778.217\Locales\zh-TW_NEUTER.pak
+2026-06-05T17:10:07 [INFO] Added link: Favorites\zh-TW_NEUTER.pak
+2026-06-05T17:10:07 [INFO] FsPutFile local=c:\Program Files\Google\Chrome\Application\148.0.7778.217\MEIPreload\manifest.json remote=\Favorites\Chrome\Application\148.0.7778.217\MEIPreload\manifest.json
+2026-06-05T17:10:07 [INFO] Added link: Favorites\manifest.json (2)
+2026-06-05T17:10:07 [INFO] FsPutFile local=c:\Program Files\Google\Chrome\Application\148.0.7778.217\MEIPreload\preloaded_data.pb remote=\Favorites\Chrome\Application\148.0.7778.217\MEIPreload\preloaded_data.pb
+2026-06-05T17:10:07 [INFO] Added link: Favorites\preloaded_data.pb
+2026-06-05T17:10:07 [INFO] FsPutFile local=c:\Program Files\Google\Chrome\Application\148.0.7778.217\PrivacySandboxAttestationsPreloaded\manifest.json remote=\Favorites\Chrome\Application\148.0.7778.217\PrivacySandboxAttestationsPreloaded\manifest.json
+2026-06-05T17:10:07 [INFO] Added link: Favorites\manifest.json (3)
+2026-06-05T17:10:07 [INFO] FsPutFile local=c:\Program Files\Google\Chrome\Application\148.0.7778.217\PrivacySandboxAttestationsPreloaded\privacy-sandbox-attestations.dat remote=\Favorites\Chrome\Application\148.0.7778.217\PrivacySandboxAttestationsPreloaded\privacy-sandbox-attestations.dat
+2026-06-05T17:10:08 [INFO] Added link: Favorites\privacy-sandbox-attestations.dat
+2026-06-05T17:10:08 [INFO] FsPutFile local=c:\Program Files\Google\Chrome\Application\148.0.7778.217\VisualElements\Logo.png remote=\Favorites\Chrome\Application\148.0.7778.217\VisualElements\Logo.png
+2026-06-05T17:10:08 [INFO] Added link: Favorites\Logo.png
+2026-06-05T17:10:08 [INFO] FsPutFile local=c:\Program Files\Google\Chrome\Application\148.0.7778.217\VisualElements\LogoBeta.png remote=\Favorites\Chrome\Application\148.0.7778.217\VisualElements\LogoBeta.png
+2026-06-05T17:10:08 [INFO] Added link: Favorites\LogoBeta.png
+2026-06-05T17:10:08 [INFO] FsPutFile local=c:\Program Files\Google\Chrome\Application\148.0.7778.217\VisualElements\LogoCanary.png remote=\Favorites\Chrome\Application\148.0.7778.217\VisualElements\LogoCanary.png
+2026-06-05T17:10:08 [INFO] Added link: Favorites\LogoCanary.png
+2026-06-05T17:10:08 [INFO] FsPutFile local=c:\Program Files\Google\Chrome\Application\148.0.7778.217\VisualElements\LogoDev.png remote=\Favorites\Chrome\Application\148.0.7778.217\VisualElements\LogoDev.png
+2026-06-05T17:10:08 [INFO] Added link: Favorites\LogoDev.png
+2026-06-05T17:10:08 [INFO] FsPutFile local=c:\Program Files\Google\Chrome\Application\148.0.7778.217\VisualElements\SmallLogo.png remote=\Favorites\Chrome\Application\148.0.7778.217\VisualElements\SmallLogo.png
+2026-06-05T17:10:08 [INFO] Added link: Favorites\SmallLogo.png
+2026-06-05T17:10:08 [INFO] FsPutFile local=c:\Program Files\Google\Chrome\Application\148.0.7778.217\VisualElements\SmallLogoBeta.png remote=\Favorites\Chrome\Application\148.0.7778.217\VisualElements\SmallLogoBeta.png
+2026-06-05T17:10:09 [INFO] Added link: Favorites\SmallLogoBeta.png
+2026-06-05T17:10:09 [INFO] FsPutFile local=c:\Program Files\Google\Chrome\Application\148.0.7778.217\VisualElements\SmallLogoCanary.png remote=\Favorites\Chrome\Application\148.0.7778.217\VisualElements\SmallLogoCanary.png
+2026-06-05T17:10:09 [INFO] Added link: Favorites\SmallLogoCanary.png
+2026-06-05T17:10:09 [INFO] FsPutFile local=c:\Program Files\Google\Chrome\Application\148.0.7778.217\VisualElements\SmallLogoDev.png remote=\Favorites\Chrome\Application\148.0.7778.217\VisualElements\SmallLogoDev.png
+2026-06-05T17:10:09 [INFO] Added link: Favorites\SmallLogoDev.png
+2026-06-05T17:10:09 [INFO] FsPutFile local=c:\Program Files\Google\Chrome\Application\148.0.7778.217\WidevineCdm\LICENSE remote=\Favorites\Chrome\Application\148.0.7778.217\WidevineCdm\LICENSE
+2026-06-05T17:10:09 [INFO] Added link: Favorites\LICENSE
+2026-06-05T17:10:09 [INFO] FsPutFile local=c:\Program Files\Google\Chrome\Application\148.0.7778.217\WidevineCdm\manifest.json remote=\Favorites\Chrome\Application\148.0.7778.217\WidevineCdm\manifest.json
+2026-06-05T17:10:09 [INFO] Added link: Favorites\manifest.json (4)
+2026-06-05T17:10:09 [INFO] FsPutFile local=c:\Program Files\Google\Chrome\Application\148.0.7778.217\WidevineCdm\_platform_specific\win_x64\widevinecdm.dll remote=\Favorites\Chrome\Application\148.0.7778.217\WidevineCdm\_platform_specific\win_x64\widevinecdm.dll
+2026-06-05T17:10:09 [INFO] Added link: Favorites\widevinecdm.dll
+2026-06-05T17:10:09 [INFO] FsPutFile local=c:\Program Files\Google\Chrome\Application\148.0.7778.217\WidevineCdm\_platform_specific\win_x64\widevinecdm.dll.sig remote=\Favorites\Chrome\Application\148.0.7778.217\WidevineCdm\_platform_specific\win_x64\widevinecdm.dll.sig
+2026-06-05T17:10:09 [INFO] Added link: Favorites\widevinecdm.dll.sig
+2026-06-05T17:10:09 [INFO] FsPutFile local=c:\Program Files\Google\Chrome\Application\PlatformExperienceHelper\platform_experience_helper.exe remote=\Favorites\Chrome\Application\PlatformExperienceHelper\platform_experience_helper.exe
+2026-06-05T17:10:09 [INFO] Added link: Favorites\platform_experience_helper.exe
+2026-06-05T17:10:09 [INFO] FsPutFile local=c:\Program Files\Google\Chrome\Temp\13280_716249284\old_chrome.exe remote=\Favorites\Chrome\Temp\13280_716249284\old_chrome.exe
+2026-06-05T17:10:09 [INFO] Added link: Favorites\old_chrome.exe
+2026-06-05T17:10:09 [INFO] Status op=5 state=1 dir=\Favorites\
+2026-06-05T17:10:10 [INFO] Status op=1 state=0 dir=\Favorites
+2026-06-05T17:10:10 [INFO] Status op=1 state=1 dir=\Favorites
+2026-06-05T17:11:06 [INFO] Status op=1 state=0 dir=\
+2026-06-05T17:11:06 [INFO] Status op=1 state=1 dir=\
+2026-06-05T17:11:51 [INFO] Status op=1 state=0 dir=\Documents
+2026-06-05T17:11:51 [INFO] Status op=1 state=1 dir=\Documents
+2026-06-05T17:12:06 [INFO] Status op=5 state=0 dir=\Documents\
+2026-06-05T17:12:06 [INFO] FsPutFile local=C:\Users\Comp\AppData\Local\Temp\_tc0\Технічне завдання до курсового проєкту.docx remote=\Documents\Технічне завдання до курсового проєкту.docx
+2026-06-05T17:12:06 [INFO] Added link: Documents\Технічне завдання до курсового проєкту.docx
+2026-06-05T17:12:06 [INFO] Status op=5 state=1 dir=\Documents\
+2026-06-05T17:12:06 [INFO] Status op=1 state=0 dir=\Documents
+2026-06-05T17:12:06 [INFO] Status op=1 state=1 dir=\Documents
+2026-06-05T17:12:09 [INFO] Status op=11 state=0 dir=\Documents
+2026-06-05T17:12:10 [INFO] Opened target: C:\Users\Comp\AppData\Local\Temp\_tc0\Технічне завдання до курсового проєкту.docx
+2026-06-05T17:12:10 [INFO] Status op=11 state=1 dir=\Documents
+2026-06-05T17:12:42 [INFO] VirtualPanel WFX started
+2026-06-05T17:12:42 [INFO] Loaded links.json
+2026-06-05T17:12:42 [INFO] Status op=1 state=0 dir=\Documents
+2026-06-05T17:12:42 [INFO] Status op=1 state=1 dir=\Documents
+2026-06-05T17:12:54 [INFO] Status op=1 state=0 dir=\
+2026-06-05T17:12:54 [INFO] Status op=1 state=1 dir=\

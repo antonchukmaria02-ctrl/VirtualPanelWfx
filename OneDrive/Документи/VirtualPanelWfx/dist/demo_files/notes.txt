@@ -1,0 +1,4 @@
+VirtualPanel plain text note.
+
+Expected test: Enter opens this file in Notepad or the default text editor.
+
